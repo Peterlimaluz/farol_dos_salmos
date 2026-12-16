@@ -180,6 +180,23 @@
         "pixabay_31180"
       ],
       "atualizado_em": "2026-12-16T12:50:26.718945"
+    },
+    "shorts_20261216_170355": {
+      "formato": "shorts",
+      "titulo": "Existe uma brecha que o mal usa contra você agora",
+      "status": "postado",
+      "youtube_id": "vYoDZ8ZBoCI",
+      "url_youtube": "https://youtu.be/vYoDZ8ZBoCI",
+      "clipes_ids": [
+        "pixabay_203511",
+        "pixabay_307864",
+        "pixabay_202753",
+        "pixabay_241923",
+        "pixabay_276027",
+        "pixabay_254698",
+        "pixabay_135721"
+      ],
+      "atualizado_em": "2026-12-16T17:04:48.372859"
     }
   },
   "clipes_usados": {
@@ -889,6 +906,55 @@
       "query": "sunrise clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-31180/",
       "usado_em": "2026-12-16T12:50:26.717639"
+    },
+    "pixabay_203511": {
+      "fonte": "pixabay",
+      "id": "203511",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-203511/",
+      "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_307864": {
+      "fonte": "pixabay",
+      "id": "307864",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-307864/",
+      "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_202753": {
+      "fonte": "pixabay",
+      "id": "202753",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-202753/",
+      "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_241923": {
+      "fonte": "pixabay",
+      "id": "241923",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-241923/",
+      "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_276027": {
+      "fonte": "pixabay",
+      "id": "276027",
+      "query": "sunbeams forest peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-276027/",
+      "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_254698": {
+      "fonte": "pixabay",
+      "id": "254698",
+      "query": "sunbeams forest peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-254698/",
+      "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_135721": {
+      "fonte": "pixabay",
+      "id": "135721",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-135721/",
+      "usado_em": "2026-12-16T17:04:48.370340"
     }
   },
   "roteiros_usados": [
