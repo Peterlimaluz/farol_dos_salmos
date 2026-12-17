@@ -197,6 +197,24 @@
         "pixabay_135721"
       ],
       "atualizado_em": "2026-12-16T17:04:48.372859"
+    },
+    "shorts_20261216_220354": {
+      "formato": "shorts",
+      "titulo": "A Oração Oculta Que Muda Seu Destino Hoje",
+      "status": "postado",
+      "youtube_id": "DVphk15pnM0",
+      "url_youtube": "https://youtu.be/DVphk15pnM0",
+      "clipes_ids": [
+        "pixabay_298643",
+        "pixabay_153821",
+        "pixabay_165063",
+        "pixabay_367164",
+        "pixabay_225057",
+        "pixabay_258799",
+        "pixabay_261978",
+        "pixabay_141651"
+      ],
+      "atualizado_em": "2026-12-16T22:05:10.848396"
     }
   },
   "clipes_usados": {
@@ -955,6 +973,62 @@
       "query": "sunset nature calm",
       "pagina_origem": "https://pixabay.com/videos/id-135721/",
       "usado_em": "2026-12-16T17:04:48.370340"
+    },
+    "pixabay_298643": {
+      "fonte": "pixabay",
+      "id": "298643",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-298643/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_153821": {
+      "fonte": "pixabay",
+      "id": "153821",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-153821/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_165063": {
+      "fonte": "pixabay",
+      "id": "165063",
+      "query": "candle light warm",
+      "pagina_origem": "https://pixabay.com/videos/id-165063/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_367164": {
+      "fonte": "pixabay",
+      "id": "367164",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-367164/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_225057": {
+      "fonte": "pixabay",
+      "id": "225057",
+      "query": "sunbeams forest peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-225057/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_258799": {
+      "fonte": "pixabay",
+      "id": "258799",
+      "query": "sunbeams forest peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-258799/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_261978": {
+      "fonte": "pixabay",
+      "id": "261978",
+      "query": "bible pages light",
+      "pagina_origem": "https://pixabay.com/videos/id-261978/",
+      "usado_em": "2026-12-16T22:05:10.845727"
+    },
+    "pixabay_141651": {
+      "fonte": "pixabay",
+      "id": "141651",
+      "query": "lighthouse sunrise sea",
+      "pagina_origem": "https://pixabay.com/videos/id-141651/",
+      "usado_em": "2026-12-16T22:05:10.845727"
     }
   },
   "roteiros_usados": [
