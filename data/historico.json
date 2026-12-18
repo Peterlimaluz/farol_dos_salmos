@@ -267,6 +267,39 @@
         "pixabay_383432"
       ],
       "atualizado_em": "2026-12-17T22:05:30.726406"
+    },
+    "longo_20261218_100445": {
+      "formato": "longo",
+      "titulo": "Ouça Este Salmo Antes de Dormir Para Acalmar Seu Coração Ansioso",
+      "status": "postado",
+      "youtube_id": "VkQxL-5HuVw",
+      "url_youtube": "https://youtu.be/VkQxL-5HuVw",
+      "clipes_ids": [
+        "pixabay_156345",
+        "pixabay_331030",
+        "pixabay_138912",
+        "pixabay_382583",
+        "pixabay_1089",
+        "pixabay_135658",
+        "pixabay_198488",
+        "pixabay_139366",
+        "pixabay_4985",
+        "pixabay_89489",
+        "pixabay_286272",
+        "pixabay_9388",
+        "pixabay_74888",
+        "pixabay_371959",
+        "pixabay_223459",
+        "pixabay_382585",
+        "pixabay_223038",
+        "pixabay_202274",
+        "pixabay_2119",
+        "pixabay_138588",
+        "pixabay_181219",
+        "pixabay_187130",
+        "pixabay_21175"
+      ],
+      "atualizado_em": "2026-12-18T10:09:31.256267"
     }
   },
   "clipes_usados": {
@@ -1305,6 +1338,167 @@
       "query": "sunbeams forest peaceful",
       "pagina_origem": "https://pixabay.com/videos/id-383432/",
       "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_156345": {
+      "fonte": "pixabay",
+      "id": "156345",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-156345/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_331030": {
+      "fonte": "pixabay",
+      "id": "331030",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-331030/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_138912": {
+      "fonte": "pixabay",
+      "id": "138912",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-138912/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_382583": {
+      "fonte": "pixabay",
+      "id": "382583",
+      "query": "sunlight rays forest trees",
+      "pagina_origem": "https://pixabay.com/videos/id-382583/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_1089": {
+      "fonte": "pixabay",
+      "id": "1089",
+      "query": "sunlight rays forest trees",
+      "pagina_origem": "https://pixabay.com/videos/id-1089/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_135658": {
+      "fonte": "pixabay",
+      "id": "135658",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-135658/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_198488": {
+      "fonte": "pixabay",
+      "id": "198488",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-198488/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_139366": {
+      "fonte": "pixabay",
+      "id": "139366",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-139366/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_4985": {
+      "fonte": "pixabay",
+      "id": "4985",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-4985/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_89489": {
+      "fonte": "pixabay",
+      "id": "89489",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-89489/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_286272": {
+      "fonte": "pixabay",
+      "id": "286272",
+      "query": "open bible warm light",
+      "pagina_origem": "https://pixabay.com/videos/id-286272/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_9388": {
+      "fonte": "pixabay",
+      "id": "9388",
+      "query": "sunlight rays forest trees",
+      "pagina_origem": "https://pixabay.com/videos/id-9388/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_74888": {
+      "fonte": "pixabay",
+      "id": "74888",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-74888/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_371959": {
+      "fonte": "pixabay",
+      "id": "371959",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-371959/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_223459": {
+      "fonte": "pixabay",
+      "id": "223459",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-223459/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_382585": {
+      "fonte": "pixabay",
+      "id": "382585",
+      "query": "sunlight rays forest trees",
+      "pagina_origem": "https://pixabay.com/videos/id-382585/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_223038": {
+      "fonte": "pixabay",
+      "id": "223038",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-223038/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_202274": {
+      "fonte": "pixabay",
+      "id": "202274",
+      "query": "lighthouse sunrise ocean",
+      "pagina_origem": "https://pixabay.com/videos/id-202274/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_2119": {
+      "fonte": "pixabay",
+      "id": "2119",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-2119/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_138588": {
+      "fonte": "pixabay",
+      "id": "138588",
+      "query": "calm ocean sunrise nature",
+      "pagina_origem": "https://pixabay.com/videos/id-138588/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_181219": {
+      "fonte": "pixabay",
+      "id": "181219",
+      "query": "sunlight rays forest trees",
+      "pagina_origem": "https://pixabay.com/videos/id-181219/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_187130": {
+      "fonte": "pixabay",
+      "id": "187130",
+      "query": "sunlight rays forest trees",
+      "pagina_origem": "https://pixabay.com/videos/id-187130/",
+      "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_21175": {
+      "fonte": "pixabay",
+      "id": "21175",
+      "query": "open bible warm light",
+      "pagina_origem": "https://pixabay.com/videos/id-21175/",
+      "usado_em": "2026-12-18T10:09:31.251271"
     }
   },
   "roteiros_usados": [
