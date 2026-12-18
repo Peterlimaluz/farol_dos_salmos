@@ -300,6 +300,24 @@
         "pixabay_21175"
       ],
       "atualizado_em": "2026-12-18T10:09:31.256267"
+    },
+    "shorts_20261218_170414": {
+      "formato": "shorts",
+      "titulo": "A Palavra do Salmo 37 Para Acalmar o Coração Aflito Hoje",
+      "status": "postado",
+      "youtube_id": "f8uiwEulO-I",
+      "url_youtube": "https://youtu.be/f8uiwEulO-I",
+      "clipes_ids": [
+        "pixabay_263100",
+        "pixabay_9041",
+        "pixabay_313767",
+        "pixabay_111179",
+        "pixabay_4753",
+        "pixabay_300192",
+        "pixabay_6350",
+        "pixabay_283585"
+      ],
+      "atualizado_em": "2026-12-18T17:05:17.415769"
     }
   },
   "clipes_usados": {
@@ -1499,6 +1517,62 @@
       "query": "open bible warm light",
       "pagina_origem": "https://pixabay.com/videos/id-21175/",
       "usado_em": "2026-12-18T10:09:31.251271"
+    },
+    "pixabay_263100": {
+      "fonte": "pixabay",
+      "id": "263100",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-263100/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_9041": {
+      "fonte": "pixabay",
+      "id": "9041",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-9041/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_313767": {
+      "fonte": "pixabay",
+      "id": "313767",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-313767/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_111179": {
+      "fonte": "pixabay",
+      "id": "111179",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-111179/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_4753": {
+      "fonte": "pixabay",
+      "id": "4753",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-4753/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_300192": {
+      "fonte": "pixabay",
+      "id": "300192",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-300192/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_6350": {
+      "fonte": "pixabay",
+      "id": "6350",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-6350/",
+      "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_283585": {
+      "fonte": "pixabay",
+      "id": "283585",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-283585/",
+      "usado_em": "2026-12-18T17:05:17.413638"
     }
   },
   "roteiros_usados": [
