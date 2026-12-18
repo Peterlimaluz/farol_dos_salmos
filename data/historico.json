@@ -249,6 +249,24 @@
         "pixabay_263552"
       ],
       "atualizado_em": "2026-12-17T17:08:13.349554"
+    },
+    "shorts_20261217_220405": {
+      "formato": "shorts",
+      "titulo": "O Poder Secreto da Oração Que Silencia Seus Inimigos",
+      "status": "postado",
+      "youtube_id": "AuAi0r_2wYo",
+      "url_youtube": "https://youtu.be/AuAi0r_2wYo",
+      "clipes_ids": [
+        "pixabay_264965",
+        "pixabay_149958",
+        "pixabay_249946",
+        "pixabay_216199",
+        "pixabay_223551",
+        "pixabay_338589",
+        "pixabay_326466",
+        "pixabay_383432"
+      ],
+      "atualizado_em": "2026-12-17T22:05:30.726406"
     }
   },
   "clipes_usados": {
@@ -1231,6 +1249,62 @@
       "query": "sunset sky clouds peaceful",
       "pagina_origem": "https://pixabay.com/videos/id-263552/",
       "usado_em": "2026-12-17T17:08:13.348428"
+    },
+    "pixabay_264965": {
+      "fonte": "pixabay",
+      "id": "264965",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-264965/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_149958": {
+      "fonte": "pixabay",
+      "id": "149958",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-149958/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_249946": {
+      "fonte": "pixabay",
+      "id": "249946",
+      "query": "lighthouse sunrise sea",
+      "pagina_origem": "https://pixabay.com/videos/id-249946/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_216199": {
+      "fonte": "pixabay",
+      "id": "216199",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-216199/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_223551": {
+      "fonte": "pixabay",
+      "id": "223551",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-223551/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_338589": {
+      "fonte": "pixabay",
+      "id": "338589",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-338589/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_326466": {
+      "fonte": "pixabay",
+      "id": "326466",
+      "query": "clouds sky heaven",
+      "pagina_origem": "https://pixabay.com/videos/id-326466/",
+      "usado_em": "2026-12-17T22:05:30.724774"
+    },
+    "pixabay_383432": {
+      "fonte": "pixabay",
+      "id": "383432",
+      "query": "sunbeams forest peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-383432/",
+      "usado_em": "2026-12-17T22:05:30.724774"
     }
   },
   "roteiros_usados": [
