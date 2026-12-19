@@ -362,6 +362,24 @@
         "pixabay_132928"
       ],
       "atualizado_em": "2026-12-19T10:07:04.701874"
+    },
+    "shorts_20261219_170417": {
+      "formato": "shorts",
+      "titulo": "Salmo 56 Para Quando o Medo Tentar Parar Sua Vida Hoje",
+      "status": "postado",
+      "youtube_id": "0ZAyCJNjOrg",
+      "url_youtube": "https://youtu.be/0ZAyCJNjOrg",
+      "clipes_ids": [
+        "pixabay_12687",
+        "pixabay_175495",
+        "pixabay_140918",
+        "pixabay_22183",
+        "pixabay_203196",
+        "pixabay_8016",
+        "pixabay_1844",
+        "pixabay_237756"
+      ],
+      "atualizado_em": "2026-12-19T17:05:13.283585"
     }
   },
   "clipes_usados": {
@@ -1785,6 +1803,62 @@
       "query": "sunrise clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-132928/",
       "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_12687": {
+      "fonte": "pixabay",
+      "id": "12687",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-12687/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_175495": {
+      "fonte": "pixabay",
+      "id": "175495",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-175495/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_140918": {
+      "fonte": "pixabay",
+      "id": "140918",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-140918/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_22183": {
+      "fonte": "pixabay",
+      "id": "22183",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-22183/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_203196": {
+      "fonte": "pixabay",
+      "id": "203196",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-203196/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_8016": {
+      "fonte": "pixabay",
+      "id": "8016",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-8016/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_1844": {
+      "fonte": "pixabay",
+      "id": "1844",
+      "query": "sunset nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-1844/",
+      "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_237756": {
+      "fonte": "pixabay",
+      "id": "237756",
+      "query": "golden sunrise sky",
+      "pagina_origem": "https://pixabay.com/videos/id-237756/",
+      "usado_em": "2026-12-19T17:05:13.281701"
     }
   },
   "roteiros_usados": [
