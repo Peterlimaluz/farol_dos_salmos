@@ -336,6 +336,32 @@
         "pixabay_12689"
       ],
       "atualizado_em": "2026-12-18T22:04:29.051385"
+    },
+    "longo_20261219_100407": {
+      "formato": "longo",
+      "titulo": "Salmo 139: O Cuidado de Deus Para Quem Se Sente Sozinho",
+      "status": "postado",
+      "youtube_id": "UKkiURP3hOU",
+      "url_youtube": "https://youtu.be/UKkiURP3hOU",
+      "clipes_ids": [
+        "pixabay_163911",
+        "pixabay_12671",
+        "pixabay_211769",
+        "pixabay_210104",
+        "pixabay_236736",
+        "pixabay_12419",
+        "pixabay_205423",
+        "pixabay_127484",
+        "pixabay_142695",
+        "pixabay_236739",
+        "pixabay_175489",
+        "pixabay_44374",
+        "pixabay_233618",
+        "pixabay_137378",
+        "pixabay_239779",
+        "pixabay_132928"
+      ],
+      "atualizado_em": "2026-12-19T10:07:04.701874"
     }
   },
   "clipes_usados": {
@@ -1647,6 +1673,118 @@
       "query": "calm water sunrise",
       "pagina_origem": "https://pixabay.com/videos/id-12689/",
       "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_163911": {
+      "fonte": "pixabay",
+      "id": "163911",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-163911/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_12671": {
+      "fonte": "pixabay",
+      "id": "12671",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-12671/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_211769": {
+      "fonte": "pixabay",
+      "id": "211769",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-211769/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_210104": {
+      "fonte": "pixabay",
+      "id": "210104",
+      "query": "church sunlight window",
+      "pagina_origem": "https://pixabay.com/videos/id-210104/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_236736": {
+      "fonte": "pixabay",
+      "id": "236736",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-236736/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_12419": {
+      "fonte": "pixabay",
+      "id": "12419",
+      "query": "church sunlight window",
+      "pagina_origem": "https://pixabay.com/videos/id-12419/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_205423": {
+      "fonte": "pixabay",
+      "id": "205423",
+      "query": "church sunlight window",
+      "pagina_origem": "https://pixabay.com/videos/id-205423/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_127484": {
+      "fonte": "pixabay",
+      "id": "127484",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-127484/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_142695": {
+      "fonte": "pixabay",
+      "id": "142695",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-142695/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_236739": {
+      "fonte": "pixabay",
+      "id": "236739",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-236739/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_175489": {
+      "fonte": "pixabay",
+      "id": "175489",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-175489/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_44374": {
+      "fonte": "pixabay",
+      "id": "44374",
+      "query": "church sunlight window",
+      "pagina_origem": "https://pixabay.com/videos/id-44374/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_233618": {
+      "fonte": "pixabay",
+      "id": "233618",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-233618/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_137378": {
+      "fonte": "pixabay",
+      "id": "137378",
+      "query": "church sunlight window",
+      "pagina_origem": "https://pixabay.com/videos/id-137378/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_239779": {
+      "fonte": "pixabay",
+      "id": "239779",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-239779/",
+      "usado_em": "2026-12-19T10:07:04.699613"
+    },
+    "pixabay_132928": {
+      "fonte": "pixabay",
+      "id": "132928",
+      "query": "sunrise clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-132928/",
+      "usado_em": "2026-12-19T10:07:04.699613"
     }
   },
   "roteiros_usados": [
