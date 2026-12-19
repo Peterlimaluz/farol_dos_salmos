@@ -318,6 +318,24 @@
         "pixabay_283585"
       ],
       "atualizado_em": "2026-12-18T17:05:17.415769"
+    },
+    "shorts_20261218_220344": {
+      "formato": "shorts",
+      "titulo": "Salmo 121: Proteção Divina Para Sua Família",
+      "status": "postado",
+      "youtube_id": "9_hA1gPTbBM",
+      "url_youtube": "https://youtu.be/9_hA1gPTbBM",
+      "clipes_ids": [
+        "pixabay_33821",
+        "pixabay_262916",
+        "pixabay_41300",
+        "pixabay_2944",
+        "pixabay_170258",
+        "pixabay_146626",
+        "pixabay_364250",
+        "pixabay_12689"
+      ],
+      "atualizado_em": "2026-12-18T22:04:29.051385"
     }
   },
   "clipes_usados": {
@@ -1573,6 +1591,62 @@
       "query": "clouds sky heaven",
       "pagina_origem": "https://pixabay.com/videos/id-283585/",
       "usado_em": "2026-12-18T17:05:17.413638"
+    },
+    "pixabay_33821": {
+      "fonte": "pixabay",
+      "id": "33821",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-33821/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_262916": {
+      "fonte": "pixabay",
+      "id": "262916",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-262916/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_41300": {
+      "fonte": "pixabay",
+      "id": "41300",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-41300/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_2944": {
+      "fonte": "pixabay",
+      "id": "2944",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-2944/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_170258": {
+      "fonte": "pixabay",
+      "id": "170258",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-170258/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_146626": {
+      "fonte": "pixabay",
+      "id": "146626",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-146626/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_364250": {
+      "fonte": "pixabay",
+      "id": "364250",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-364250/",
+      "usado_em": "2026-12-18T22:04:29.050152"
+    },
+    "pixabay_12689": {
+      "fonte": "pixabay",
+      "id": "12689",
+      "query": "calm water sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-12689/",
+      "usado_em": "2026-12-18T22:04:29.050152"
     }
   },
   "roteiros_usados": [
