@@ -450,6 +450,26 @@
         "pixabay_95631"
       ],
       "atualizado_em": "2026-12-20T10:09:20.265667"
+    },
+    "shorts_20261220_170404": {
+      "formato": "shorts",
+      "titulo": "O Papiro Rylands e o Fragmento Mais Antigo do Novo Testamento",
+      "status": "postado",
+      "youtube_id": "MHpe5VYzhaY",
+      "url_youtube": "https://youtu.be/MHpe5VYzhaY",
+      "clipes_ids": [
+        "pixabay_86343",
+        "pixabay_175816",
+        "pixabay_129695",
+        "pixabay_128273",
+        "pixabay_311704",
+        "pixabay_135958",
+        "pixabay_210283",
+        "pixabay_197898",
+        "pixabay_378720",
+        "pixabay_161009"
+      ],
+      "atualizado_em": "2026-12-20T17:05:13.342163"
     }
   },
   "clipes_usados": {
@@ -2279,6 +2299,76 @@
       "query": "old parchment scroll candle dark",
       "pagina_origem": "https://pixabay.com/videos/id-95631/",
       "usado_em": "2026-12-20T10:09:19.850591"
+    },
+    "pixabay_86343": {
+      "fonte": "pixabay",
+      "id": "86343",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-86343/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_175816": {
+      "fonte": "pixabay",
+      "id": "175816",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-175816/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_129695": {
+      "fonte": "pixabay",
+      "id": "129695",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-129695/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_128273": {
+      "fonte": "pixabay",
+      "id": "128273",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-128273/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_311704": {
+      "fonte": "pixabay",
+      "id": "311704",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-311704/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_135958": {
+      "fonte": "pixabay",
+      "id": "135958",
+      "query": "old parchment candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-135958/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_210283": {
+      "fonte": "pixabay",
+      "id": "210283",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-210283/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_197898": {
+      "fonte": "pixabay",
+      "id": "197898",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-197898/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_378720": {
+      "fonte": "pixabay",
+      "id": "378720",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-378720/",
+      "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_161009": {
+      "fonte": "pixabay",
+      "id": "161009",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-161009/",
+      "usado_em": "2026-12-20T17:05:13.339978"
     }
   },
   "roteiros_usados": [
