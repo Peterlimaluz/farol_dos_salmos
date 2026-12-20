@@ -380,6 +380,27 @@
         "pixabay_237756"
       ],
       "atualizado_em": "2026-12-19T17:05:13.283585"
+    },
+    "shorts_20261219_220356": {
+      "formato": "shorts",
+      "titulo": "O Túnel de Ezequias: A Obra Subterrânea de Jerusalém",
+      "status": "postado",
+      "youtube_id": "X3r2KXh2T7Q",
+      "url_youtube": "https://youtu.be/X3r2KXh2T7Q",
+      "clipes_ids": [
+        "pixabay_144043",
+        "pixabay_177715",
+        "pixabay_192011",
+        "pixabay_95608",
+        "pixabay_175213",
+        "pixabay_304330",
+        "pixabay_128121",
+        "pixabay_217515",
+        "pixabay_224512",
+        "pixabay_222163",
+        "pixabay_4613"
+      ],
+      "atualizado_em": "2026-12-19T22:05:10.495467"
     }
   },
   "clipes_usados": {
@@ -1859,6 +1880,83 @@
       "query": "golden sunrise sky",
       "pagina_origem": "https://pixabay.com/videos/id-237756/",
       "usado_em": "2026-12-19T17:05:13.281701"
+    },
+    "pixabay_144043": {
+      "fonte": "pixabay",
+      "id": "144043",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-144043/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_177715": {
+      "fonte": "pixabay",
+      "id": "177715",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-177715/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_192011": {
+      "fonte": "pixabay",
+      "id": "192011",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-192011/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_95608": {
+      "fonte": "pixabay",
+      "id": "95608",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-95608/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_175213": {
+      "fonte": "pixabay",
+      "id": "175213",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-175213/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_304330": {
+      "fonte": "pixabay",
+      "id": "304330",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-304330/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_128121": {
+      "fonte": "pixabay",
+      "id": "128121",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-128121/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_217515": {
+      "fonte": "pixabay",
+      "id": "217515",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-217515/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_224512": {
+      "fonte": "pixabay",
+      "id": "224512",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-224512/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_222163": {
+      "fonte": "pixabay",
+      "id": "222163",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-222163/",
+      "usado_em": "2026-12-19T22:05:10.492725"
+    },
+    "pixabay_4613": {
+      "fonte": "pixabay",
+      "id": "4613",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-4613/",
+      "usado_em": "2026-12-19T22:05:10.492725"
     }
   },
   "roteiros_usados": [
