@@ -470,6 +470,26 @@
         "pixabay_161009"
       ],
       "atualizado_em": "2026-12-20T17:05:13.342163"
+    },
+    "shorts_20261220_220358": {
+      "formato": "shorts",
+      "titulo": "O Livro de Enoque e os Segredos dos Anjos Caídos",
+      "status": "postado",
+      "youtube_id": "a-O6-Kus8hk",
+      "url_youtube": "https://youtu.be/a-O6-Kus8hk",
+      "clipes_ids": [
+        "pixabay_4340",
+        "pixabay_228024",
+        "pixabay_130431",
+        "pixabay_148094",
+        "pixabay_214949",
+        "pixabay_26085",
+        "pixabay_33077",
+        "pixabay_150006",
+        "pixabay_231659",
+        "pixabay_170226"
+      ],
+      "atualizado_em": "2026-12-20T22:04:45.578886"
     }
   },
   "clipes_usados": {
@@ -2369,6 +2389,76 @@
       "query": "medieval monastery corridor dark",
       "pagina_origem": "https://pixabay.com/videos/id-161009/",
       "usado_em": "2026-12-20T17:05:13.339978"
+    },
+    "pixabay_4340": {
+      "fonte": "pixabay",
+      "id": "4340",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-4340/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_228024": {
+      "fonte": "pixabay",
+      "id": "228024",
+      "query": "candle flame dark church",
+      "pagina_origem": "https://pixabay.com/videos/id-228024/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_130431": {
+      "fonte": "pixabay",
+      "id": "130431",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-130431/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_148094": {
+      "fonte": "pixabay",
+      "id": "148094",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-148094/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_214949": {
+      "fonte": "pixabay",
+      "id": "214949",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-214949/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_26085": {
+      "fonte": "pixabay",
+      "id": "26085",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-26085/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_33077": {
+      "fonte": "pixabay",
+      "id": "33077",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-33077/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_150006": {
+      "fonte": "pixabay",
+      "id": "150006",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-150006/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_231659": {
+      "fonte": "pixabay",
+      "id": "231659",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-231659/",
+      "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_170226": {
+      "fonte": "pixabay",
+      "id": "170226",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-170226/",
+      "usado_em": "2026-12-20T22:04:45.577170"
     }
   },
   "roteiros_usados": [
