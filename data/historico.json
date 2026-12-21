@@ -490,6 +490,41 @@
         "pixabay_170226"
       ],
       "atualizado_em": "2026-12-20T22:04:45.578886"
+    },
+    "longo_20261221_100412": {
+      "formato": "longo",
+      "titulo": "O Mosteiro no Deserto Que Guarda Manuscritos Milenares no Sinai",
+      "status": "postado",
+      "youtube_id": "ku9YtyQn5Iw",
+      "url_youtube": "https://youtu.be/ku9YtyQn5Iw",
+      "clipes_ids": [
+        "pixabay_133836",
+        "pixabay_182475",
+        "pixabay_138193",
+        "pixabay_128424",
+        "pixabay_226265",
+        "pixabay_4101",
+        "pixabay_14088",
+        "pixabay_86847",
+        "pixabay_144045",
+        "pixabay_270851",
+        "pixabay_216832",
+        "pixabay_154549",
+        "pixabay_170907",
+        "pixabay_213398",
+        "pixabay_35423",
+        "pixabay_4926",
+        "pixabay_248",
+        "pixabay_281134",
+        "pixabay_20773",
+        "pixabay_238543",
+        "pixabay_216833",
+        "pixabay_156220",
+        "pixabay_186531",
+        "pixabay_207307",
+        "pixabay_113815"
+      ],
+      "atualizado_em": "2026-12-21T10:06:34.938133"
     }
   },
   "clipes_usados": {
@@ -2459,6 +2494,181 @@
       "query": "ancient temple ruins aerial",
       "pagina_origem": "https://pixabay.com/videos/id-170226/",
       "usado_em": "2026-12-20T22:04:45.577170"
+    },
+    "pixabay_133836": {
+      "fonte": "pixabay",
+      "id": "133836",
+      "query": "medieval monastery stone corridor",
+      "pagina_origem": "https://pixabay.com/videos/id-133836/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_182475": {
+      "fonte": "pixabay",
+      "id": "182475",
+      "query": "petra ancient architecture jordan",
+      "pagina_origem": "https://pixabay.com/videos/id-182475/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_138193": {
+      "fonte": "pixabay",
+      "id": "138193",
+      "query": "old parchment scroll candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-138193/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_128424": {
+      "fonte": "pixabay",
+      "id": "128424",
+      "query": "ancient greek temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-128424/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_226265": {
+      "fonte": "pixabay",
+      "id": "226265",
+      "query": "medieval monastery stone corridor",
+      "pagina_origem": "https://pixabay.com/videos/id-226265/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_4101": {
+      "fonte": "pixabay",
+      "id": "4101",
+      "query": "old parchment scroll candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4101/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_14088": {
+      "fonte": "pixabay",
+      "id": "14088",
+      "query": "jerusalem old city architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-14088/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_86847": {
+      "fonte": "pixabay",
+      "id": "86847",
+      "query": "ancient desert cave canyon",
+      "pagina_origem": "https://pixabay.com/videos/id-86847/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_144045": {
+      "fonte": "pixabay",
+      "id": "144045",
+      "query": "desert ancient ruins israel",
+      "pagina_origem": "https://pixabay.com/videos/id-144045/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_270851": {
+      "fonte": "pixabay",
+      "id": "270851",
+      "query": "petra ancient architecture jordan",
+      "pagina_origem": "https://pixabay.com/videos/id-270851/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_216832": {
+      "fonte": "pixabay",
+      "id": "216832",
+      "query": "old parchment scroll candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-216832/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_154549": {
+      "fonte": "pixabay",
+      "id": "154549",
+      "query": "gothic abbey church interior dark",
+      "pagina_origem": "https://pixabay.com/videos/id-154549/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_170907": {
+      "fonte": "pixabay",
+      "id": "170907",
+      "query": "ancient greek temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-170907/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_213398": {
+      "fonte": "pixabay",
+      "id": "213398",
+      "query": "ancient greek temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-213398/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_35423": {
+      "fonte": "pixabay",
+      "id": "35423",
+      "query": "petra ancient architecture jordan",
+      "pagina_origem": "https://pixabay.com/videos/id-35423/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_4926": {
+      "fonte": "pixabay",
+      "id": "4926",
+      "query": "old parchment scroll candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4926/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_248": {
+      "fonte": "pixabay",
+      "id": "248",
+      "query": "ancient desert cave canyon",
+      "pagina_origem": "https://pixabay.com/videos/id-248/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_281134": {
+      "fonte": "pixabay",
+      "id": "281134",
+      "query": "petra ancient architecture jordan",
+      "pagina_origem": "https://pixabay.com/videos/id-281134/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_20773": {
+      "fonte": "pixabay",
+      "id": "20773",
+      "query": "petra ancient architecture jordan",
+      "pagina_origem": "https://pixabay.com/videos/id-20773/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_238543": {
+      "fonte": "pixabay",
+      "id": "238543",
+      "query": "medieval monastery stone corridor",
+      "pagina_origem": "https://pixabay.com/videos/id-238543/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_216833": {
+      "fonte": "pixabay",
+      "id": "216833",
+      "query": "old parchment scroll candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-216833/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_156220": {
+      "fonte": "pixabay",
+      "id": "156220",
+      "query": "desert ancient ruins israel",
+      "pagina_origem": "https://pixabay.com/videos/id-156220/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_186531": {
+      "fonte": "pixabay",
+      "id": "186531",
+      "query": "ancient greek temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-186531/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_207307": {
+      "fonte": "pixabay",
+      "id": "207307",
+      "query": "gothic abbey church interior dark",
+      "pagina_origem": "https://pixabay.com/videos/id-207307/",
+      "usado_em": "2026-12-21T10:06:34.936323"
+    },
+    "pixabay_113815": {
+      "fonte": "pixabay",
+      "id": "113815",
+      "query": "ancient greek temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-113815/",
+      "usado_em": "2026-12-21T10:06:34.936323"
     }
   },
   "roteiros_usados": [
