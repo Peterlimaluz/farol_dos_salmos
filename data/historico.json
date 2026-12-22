@@ -546,6 +546,26 @@
         "pixabay_207357"
       ],
       "atualizado_em": "2026-12-21T17:04:53.800012"
+    },
+    "shorts_20261221_220418": {
+      "formato": "shorts",
+      "titulo": "O Códice Vaticano e a Bíblia Mais Antiga do Vaticano",
+      "status": "postado",
+      "youtube_id": "5y4-wrlSOgY",
+      "url_youtube": "https://youtu.be/5y4-wrlSOgY",
+      "clipes_ids": [
+        "pixabay_91523",
+        "pixabay_144042",
+        "pixabay_135760",
+        "pixabay_284566",
+        "pixabay_94821",
+        "pixabay_147663",
+        "pixabay_126788",
+        "pixabay_154976",
+        "pixabay_167088",
+        "pixabay_226122"
+      ],
+      "atualizado_em": "2026-12-21T22:05:16.657830"
     }
   },
   "clipes_usados": {
@@ -2767,6 +2787,76 @@
       "query": "candle flame dark church",
       "pagina_origem": "https://pixabay.com/videos/id-207357/",
       "usado_em": "2026-12-21T17:04:53.798198"
+    },
+    "pixabay_91523": {
+      "fonte": "pixabay",
+      "id": "91523",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-91523/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_144042": {
+      "fonte": "pixabay",
+      "id": "144042",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-144042/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_135760": {
+      "fonte": "pixabay",
+      "id": "135760",
+      "query": "ancient temple ruins aerial",
+      "pagina_origem": "https://pixabay.com/videos/id-135760/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_284566": {
+      "fonte": "pixabay",
+      "id": "284566",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-284566/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_94821": {
+      "fonte": "pixabay",
+      "id": "94821",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-94821/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_147663": {
+      "fonte": "pixabay",
+      "id": "147663",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-147663/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_126788": {
+      "fonte": "pixabay",
+      "id": "126788",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-126788/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_154976": {
+      "fonte": "pixabay",
+      "id": "154976",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-154976/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_167088": {
+      "fonte": "pixabay",
+      "id": "167088",
+      "query": "jerusalem old city walls",
+      "pagina_origem": "https://pixabay.com/videos/id-167088/",
+      "usado_em": "2026-12-21T22:05:16.620576"
+    },
+    "pixabay_226122": {
+      "fonte": "pixabay",
+      "id": "226122",
+      "query": "ancient ruins columns shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-226122/",
+      "usado_em": "2026-12-21T22:05:16.620576"
     }
   },
   "roteiros_usados": [
