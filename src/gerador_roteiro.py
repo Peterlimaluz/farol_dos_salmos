@@ -1,214 +1,244 @@
+"""
+Gerador de Roteiros dedicado ao canal FAROL DOS SALMOS (Orações • Salmos • Palavra de Fé).
+
+Diferencia o Farol dos Salmos do Subsolo Sagrado:
+- PROÍBE tom de segredos, mistérios, curiosidades, teorias ou arqueologia clickbait.
+- Gera exclusivamente orações guiadas, salmos meditados, versículos bíblicos e palavras
+  de fé, consolo, esperança, gratidão e paz para o coração.
+- Mantém assinatura 100% compatível com `main.py` (`gerar_roteiro_automatico`).
+"""
+
+from __future__ import annotations
+
 import json
 import os
+import random
 import re
-import time
+from typing import Any
+
 import requests
 
-MODELOS_GEMINI = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.5-flash",
-    "gemini-2.5-flash",
+GEMINI_MODELOS = (
+    os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash",
+    "gemini-2.0-flash",
     "gemini-2.5-flash-lite",
+)
+
+PILARES_FE = [
+    (
+        "oracao_manha_esperanca",
+        "Oração da manhã para entregar o dia nas mãos de Deus, renovar a esperança e trazer paz ao coração.",
+        "Salmo 5:3 / Lamentações 3:22-23",
+    ),
+    (
+        "salmo_protecao_refugio",
+        "Meditação e oração baseada em um Salmo de proteção, livramento e abrigo para a família.",
+        "Salmo 91 / Salmo 121 / Salmo 46",
+    ),
+    (
+        "consolo_ansiedade_cansaco",
+        "Palavra bíblica de acolhimento para quem está cansado, ansioso ou passando por um momento difícil.",
+        "Mateus 11:28 / Filipenses 4:6-7 / Salmo 23",
+    ),
+    (
+        "fe_dias_dificeis",
+        "Mensagem de fé e encorajamento lembrando que Deus não abandona ninguém na tempestade.",
+        "Isaías 41:10 / Salmo 34:18 / Josué 1:9",
+    ),
+    (
+        "oracao_noite_paz",
+        "Oração serena para o fim do dia, entregando preocupações, agradecendo e pedindo descanso em paz.",
+        "Salmo 4:8 / Salmo 127:2",
+    ),
+    (
+        "gratidao_bencao_familia",
+        "Palavra de gratidão, bênção sobre o lar, saúde, trabalho e renovação espiritual.",
+        "Números 6:24-26 / Salmo 103 / Provérbios 3:5-6",
+    ),
 ]
 
-MODELOS_GROQ = [
-    "llama-3.3-70b-versatile",
-    "llama-3.1-8b-instant",
-]
+TERMOS_PROIBIDOS_CURIOSIDADE = (
+    "segredo",
+    "segredos",
+    "mistério",
+    "misterio",
+    "curiosidade",
+    "curiosidades",
+    "ninguém te contou",
+    "ninguem te contou",
+    "escondido",
+    "oculto",
+    "ocultos",
+    "proibido",
+    "proibidos",
+    "arqueologia",
+    "enigma",
+    "código secreto",
+    "codigo secreto",
+    "teoria",
+    "o que a igreja esconde",
+)
 
 
-def _obter_modelos_gemini() -> list[str]:
-    modelo_env = os.getenv("GEMINI_MODEL", "").strip()
-    if modelo_env:
-        return [modelo_env] + [m for m in MODELOS_GEMINI if m != modelo_env]
-    return list(MODELOS_GEMINI)
+def _extrair_json(texto: str) -> dict[str, Any]:
+    limpo = (texto or "").strip()
+    limpo = re.sub(r"^```(?:json)?\s*", "", limpo)
+    limpo = re.sub(r"\s*```$", "", limpo)
+    try:
+        obj = json.loads(limpo)
+        return obj if isinstance(obj, dict) else {}
+    except Exception:
+        m = re.search(r"\{[\s\S]*\}", limpo)
+        if not m:
+            return {}
+        try:
+            obj = json.loads(m.group(0))
+            return obj if isinstance(obj, dict) else {}
+        except Exception:
+            return {}
 
 
-def _extrair_json(texto: str) -> dict:
-    limpo = texto.strip()
-    bloco = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", limpo, re.DOTALL)
-    if bloco:
-        limpo = bloco.group(1)
-    inicio = limpo.find("{")
-    fim = limpo.rfind("}")
-    if inicio != -1 and fim != -1 and fim > inicio:
-        limpo = limpo[inicio:fim + 1]
-    return json.loads(limpo)
+def _contem_tom_curiosidade(titulo: str, narracao: str) -> bool:
+    t_norm = (titulo or "").lower()
+    n_norm = (narracao or "").lower()
+    if any(termo in t_norm for termo in TERMOS_PROIBIDOS_CURIOSIDADE):
+        return True
+    if any(termo in n_norm[:260] for termo in TERMOS_PROIBIDOS_CURIOSIDADE):
+        return True
+    return False
 
 
-def _montar_prompt(cfg: dict, formato: str, titulos_ja_usados: list[str] | None) -> str:
-    canal_nome = cfg["canal"]["nome"]
-    nicho = cfg["canal"]["nicho"]
-    roteiro_cfg = cfg.get("roteiro", {})
-    eh_short = formato == "shorts"
-
-    evitar = ""
-    if titulos_ja_usados:
-        lista = "\n".join(f"- {t}" for t in titulos_ja_usados[-30:])
-        evitar = (
-            f"\nNÃO repita nem crie variações parecidas com estes títulos já publicados:\n{lista}\n"
-        )
-
-    diretrizes_nicho = roteiro_cfg.get("diretrizes", "").strip()
-    exemplos_titulo = roteiro_cfg.get("exemplos_titulo", [])
-    palavras_evitar = roteiro_cfg.get(
-        "palavras_evitar_titulo",
-        ["oculto", "oculta", "secreto", "secreta", "misterioso", "silencioso", "silenciosa"],
-    )
-
-    bloco_nicho = ""
-    if diretrizes_nicho:
-        bloco_nicho += f"\nDIRETRIZES ESPECÍFICAS DESTE CANAL:\n{diretrizes_nicho}\n"
-    if exemplos_titulo:
-        ex_str = "\n".join(f"- {e}" for e in exemplos_titulo)
-        bloco_nicho += f"\nESTILOS DE TÍTULO QUE FUNCIONAM BEM NESTE CANAL (use como inspiração de formato, nunca copie):\n{ex_str}\n"
-
-    if eh_short:
-        regras_tamanho = (
-            "Formato: YouTube Shorts (30 a 42 segundos de fala).\n"
-            "Escreva entre 75 e 105 palavras na narração.\n"
-            "Abra nos primeiros 2 segundos com uma frase direta, concreta e impossível de ignorar."
-        )
-    else:
-        regras_tamanho = (
-            "Formato: Vídeo longo de YouTube (3 a 5 minutos de fala).\n"
-            "Escreva entre 480 e 720 palavras na narração, dividido em: gancho forte, "
-            "3 blocos de desenvolvimento com exemplos concretos/reais e fechamento memorável."
-        )
-
-    return (
-        f"Você é roteirista sênior de canais dark de altíssima retenção no YouTube Brasil.\n"
-        f"Canal: {canal_nome}\n"
-        f"Nicho: {nicho}\n"
-        f"Idioma: Português do Brasil impecável (use acentuação correta sempre, tom natural, zero clichês robóticos).\n"
-        f"{regras_tamanho}\n"
-        f"{bloco_nicho}"
-        f"{evitar}\n"
-        f"REGRAS OBRIGATÓRIAS DE QUALIDADE:\n"
-        f"- EVITE usar palavras gastas no título como: {', '.join(palavras_evitar)}. Prefira títulos específicos, concretos e curiosos.\n"
-        f"- O título deve ter no máximo 72 caracteres, acentuação perfeita, sem aspas, sem hashtags e sem símbolos < ou >.\n"
-        f"- A descrição deve ter 2 a 3 frases originais de SEO resumindo o assunto exato deste vídeo (sem < ou >).\n"
-        f"- O campo 'texto_thumb' deve ter EXATAMENTE 2 a 4 palavras curtas em MAIÚSCULAS para capa de vídeo (ex: 'PERDA DE R$ 1.800' ou 'SALMO 91 HOJE').\n"
-        f"- A narração deve ser texto corrido pronto para voz em áudio (sem [corte], sem asteriscos, sem emojis, sem listas numeradas).\n"
-        f"- Responda APENAS com um JSON válido neste formato exato:\n"
-        f'{{"titulo": "...", "descricao": "...", "texto_thumb": "...", "narracao": "..."}}'
-    )
-
-
-def _validar_resposta(dados: dict) -> tuple[str | None, str | None, str | None, str | None]:
-    titulo = str(dados.get("titulo", "")).strip().strip('"').strip("'")
-    narracao = str(dados.get("narracao", "")).strip()
-    descricao = str(dados.get("descricao", "")).strip()
-    texto_thumb = str(dados.get("texto_thumb", "")).strip().upper()
-
-    if not titulo or len(narracao.split()) < 40:
-        return None, None, None, None
-    if not texto_thumb:
-        texto_thumb = " ".join(titulo.split()[:3]).upper()
-    return titulo, narracao, descricao or None, texto_thumb[:32]
-
-
-def _chamar_gemini(prompt: str) -> tuple[str | None, str | None, str | None, str | None]:
-    api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        return None, None, None, None
-
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.9,
-            "responseMimeType": "application/json",
-        },
-    }
-
-    for modelo in _obter_modelos_gemini():
+def _chamar_gemini(prompt: str, api_key: str) -> str:
+    for modelo in GEMINI_MODELOS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
-        for tentativa in range(1, 4):
-            try:
-                resp = requests.post(url, params={"key": api_key}, json=payload, timeout=50)
-                if resp.status_code == 404:
-                    print(f"    [AVISO Gemini] Modelo {modelo} indisponível (404). Testando próximo...")
-                    break
-                if resp.status_code in (429, 500, 503):
-                    espera = 6 * tentativa
-                    print(f"    [AVISO Gemini] {modelo} HTTP {resp.status_code} (tentativa {tentativa}/3). Aguardando {espera}s...")
-                    time.sleep(espera)
-                    continue
-                if resp.status_code != 200:
-                    print(f"    [AVISO Gemini] {modelo} HTTP {resp.status_code}: {resp.text[:160]}")
-                    break
-
-                cand = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-                res = _validar_resposta(_extrair_json(cand))
-                if res[0]:
-                    print(f"    [OK] Roteiro único gerado via Gemini ({modelo}).")
-                    return res
-            except Exception as e:
-                print(f"    [AVISO Gemini] Erro em {modelo} (tentativa {tentativa}/3): {e}")
-                time.sleep(4 * tentativa)
-
-    return None, None, None, None
-
-
-def _chamar_groq(prompt: str) -> tuple[str | None, str | None, str | None, str | None]:
-    api_key = os.getenv("GROQ_API_KEY", "").strip()
-    if not api_key:
-        return None, None, None, None
-
-    headers = {
-        "Authorization": f"Bearer {api_key}",
-        "Content-Type": "application/json",
-    }
-
-    for modelo in MODELOS_GROQ:
         payload = {
-            "model": modelo,
-            "temperature": 0.85,
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": "Você responde estritamente com JSON válido em Português do Brasil."},
-                {"role": "user", "content": prompt},
-            ],
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.75,
+                "responseMimeType": "application/json",
+            },
         }
         try:
-            resp = requests.post(
-                "https://api.groq.com/openai/v1/chat/completions",
-                headers=headers,
-                json=payload,
-                timeout=40,
-            )
+            resp = requests.post(url, params={"key": api_key}, json=payload, timeout=45)
             if resp.status_code != 200:
-                print(f"    [AVISO Groq] {modelo} HTTP {resp.status_code}: {resp.text[:160]}")
                 continue
-            conteudo = resp.json()["choices"][0]["message"]["content"]
-            res = _validar_resposta(_extrair_json(conteudo))
-            if res[0]:
-                print(f"    [OK] Roteiro único gerado via Groq fallback ({modelo}).")
-                return res
-        except Exception as e:
-            print(f"    [AVISO Groq] Erro em {modelo}: {e}")
+            data = resp.json()
+            cands = data.get("candidates", [])
+            if isinstance(cands, list) and cands:
+                parts = cands[0].get("content", {}).get("parts", [])
+                if isinstance(parts, list) and parts:
+                    return str(parts[0].get("text", ""))
+        except Exception:
+            continue
+    return ""
 
-    return None, None, None, None
+
+def _chamar_groq(prompt: str, api_key: str) -> str:
+    try:
+        resp = requests.post(
+            "https://api.groq.com/openai/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "model": "llama-3.3-70b-versatile",
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.75,
+            },
+            timeout=45,
+        )
+        if resp.status_code != 200:
+            return ""
+        data = resp.json()
+        choices = data.get("choices", [])
+        if isinstance(choices, list) and choices:
+            return str(choices[0].get("message", {}).get("content", ""))
+    except Exception:
+        return ""
+    return ""
 
 
 def gerar_roteiro_automatico(
-    cfg: dict,
+    cfg: dict[str, Any],
     formato: str = "shorts",
     titulos_ja_usados: list[str] | None = None,
-) -> tuple[str | None, str | None, str | None, str | None]:
+) -> tuple[str | None, str | None]:
     """
-    Gera (titulo, narracao, descricao_unica, texto_thumb) via Gemini,
-    com fallback automático para Groq (Llama 3.3) se o Gemini der 503/timeout.
+    Gera um roteiro devocional (Oração, Salmo ou Palavra de Fé e Esperança)
+    para o Farol dos Salmos, bloqueando qualquer desvio para curiosidades/segredos.
     """
-    prompt = _montar_prompt(cfg, formato, titulos_ja_usados)
+    gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
+    groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    if not gemini_key and not groq_key:
+        print(" [AVISO] GEMINI_API_KEY e GROQ_API_KEY não definidas.")
+        return None, None
 
-    res = _chamar_gemini(prompt)
-    if res[0]:
-        return res
+    canal_cfg = cfg.get("canal", {}) if isinstance(cfg.get("canal"), dict) else {}
+    canal_nome = str(canal_cfg.get("nome", "Farol dos Salmos"))
+    eh_short = formato == "shorts"
 
-    print("    [INFO] Gemini indisponível nesta execução; acionando fallback Groq...")
-    res_groq = _chamar_groq(prompt)
-    if res_groq[0]:
-        return res_groq
+    pilar_id, pilar_desc, pilar_refs = random.choice(PILARES_FE)
 
-    return None, None, None, None
+    evitar = ""
+    if titulos_ja_usados:
+        lista = "\n".join(f"- {t}" for t in titulos_ja_usados[-20:])
+        evitar = f"\nNÃO repita nem faça variações parecidas com estes títulos já publicados:\n{lista}\n"
+
+    if eh_short:
+        regras_tamanho = (
+            "Formato: YouTube Shorts devocional (35 a 50 segundos de fala serena).\n"
+            "Escreva entre 75 e 110 palavras na narração.\n"
+            "Estrutura: (1) abertura acolhedora direta ao coração de quem ouve, "
+            "(2) um versículo ou trecho real da Bíblia/Salmo citado com clareza, "
+            "(3) uma oração curta de fé e esperança, e (4) fechamento gentil convidando a responder 'Amém'."
+        )
+    else:
+        regras_tamanho = (
+            "Formato: Vídeo longo devocional de oração e meditação bíblica (3 a 5 minutos de fala calma).\n"
+            "Escreva entre 420 e 620 palavras na narração.\n"
+            "Estrutura: (1) acolhimento sereno para quem busca paz hoje, "
+            "(2) leitura pausada de um Salmo ou passagem bíblica real, "
+            "(3) reflexão prática de fé, esperança e consolo para a vida diária, "
+            "(4) oração guiada sincera pela família, saúde e paz no coração, "
+            "(5) encerramento amoroso convidando a escrever 'Amém' e compartilhar com alguém querido."
+        )
+
+    prompt = (
+        f"Você é o escritor devocional do canal '{canal_nome}' (Orações • Salmos • Palavra de Fé).\n"
+        f"Sua missão é levar paz, esperança, fé cristã genuína, oração e a Palavra da Bíblia às pessoas.\n"
+        f"Tema sorteado hoje ({pilar_id}): {pilar_desc}\n"
+        f"Referências sugeridas (escolha uma ou outra passagem bíblica real): {pilar_refs}\n"
+        f"Idioma: Português do Brasil, acolhedor, humano, sereno e reverente.\n"
+        f"{regras_tamanho}\n"
+        f"{evitar}\n"
+        f"PROIBIÇÕES ABSOLUTAS:\n"
+        f"- NUNCA use tom de curiosidade, mistério, segredo oculto, arqueologia ou sensacionalismo.\n"
+        f"- NUNCA use palavras como 'segredo', 'mistério', 'ninguém te contou', 'oculto', 'proibido' ou 'curiosidade'.\n"
+        f"- Não invente versículos falsos: cite apenas passagens reais da Bíblia (Salmos, Evangelhos, Isaías, Provérbios, etc.).\n"
+        f"- O título deve ter no máximo 72 caracteres, transmitir fé, paz ou oração (sem aspas e sem < ou >).\n"
+        f"- A narração deve ser texto corrido pronto para leitura em voz alta (sem colchetes, sem asteriscos, sem emojis).\n"
+        f"- Responda APENAS com um JSON válido neste formato exato:\n"
+        f'{{"titulo": "...", "narracao": "..."}}'
+    )
+
+    for tentativa in range(1, 4):
+        texto_resp = _chamar_gemini(prompt, gemini_key) if gemini_key else ""
+        if not texto_resp and groq_key:
+            texto_resp = _chamar_groq(prompt, groq_key)
+
+        parsed = _extrair_json(texto_resp)
+        titulo = str(parsed.get("titulo", "")).strip()
+        narracao = str(parsed.get("narracao", "")).strip()
+
+        if len(titulo) < 10 or len(narracao) < 60:
+            print(f"    [AVISO] Tentativa {tentativa}: retorno curto ou inválido.")
+            continue
+
+        if _contem_tom_curiosidade(titulo, narracao):
+            print(f"    [BLOQUEADO] Tentativa {tentativa} caiu em tom de curiosidade/segredo ('{titulo}'). Regenerando...")
+            continue
+
+        return titulo, narracao
+
+    return None, None

@@ -1,18 +1,21 @@
 {
+  "canal_chave": "farol_dos_salmos",
   "selo": "FAROL DOS SALMOS",
   "cor_destaque": "#F6C978",
   "cor_badge": "#1E3A5F",
+  "usar_serif_capa": true,
   "voz": "pt-BR-AntonioNeural",
   "rate_base": "-12%",
-  "pitch_base": "-5Hz",
-  "estilo_narrativo": "Narração solene, pausada e restauradora: contexto histórico real dos Salmos, arqueologia bíblica e aplicação prática para paz em dias difíceis.",
+  "pitch_base": "-4Hz",
+  "estilo_narrativo": "Oração guiada, leitura meditada dos Salmos e Palavra de Fé e Esperança: tom sereno, acolhedor, pastoral e restaurador para acalmar a ansiedade, fortalecer a fé e abençoar a família. PROIBIDO usar tom de curiosidades, segredos ocultos ou arqueologia.",
   "termos_bloqueados_visuais": [
     "skateboard",
     "neon",
     "occult",
     "tarot",
-    "city traffic"
-  ],
-  "canal_chave": "farol_dos_salmos",
-  "usar_serif_capa": true
+    "skull",
+    "horror",
+    "city traffic",
+    "marina"
+  ]
 }

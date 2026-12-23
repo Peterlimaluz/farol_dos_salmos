@@ -1,174 +1,114 @@
 {
   "canal": {
-    "nome": "Subsolo Sagrado",
-    "nicho": "arqueologia_biblica_livros_apocrifos_manuscritos_antigos_e_historia_das_religioes",
-    "categoria_youtube": "27",
+    "nome": "Farol dos Salmos",
+    "nicho": "oracoes_salmos_palavra_de_fe_e_esperanca",
+    "categoria_youtube": "22",
     "idioma": "pt-BR",
     "privacidade_padrao": "public"
   },
   "limites": {
     "max_longos_dia": 1,
-    "max_shorts_dia": 2
+    "max_shorts_dia": 2,
+    "max_uploads_por_execucao": 1
   },
   "captura": {
     "fontes": [
-      "pexels",
-      "pixabay"
+      "pixabay",
+      "pexels"
     ],
     "queries_longo": [
-      "ancient cathedral dark light rays",
-      "desert ancient ruins israel",
-      "old parchment scroll candle dark",
-      "ancient temple ruins history",
-      "jerusalem old city architecture",
-      "medieval monastery stone corridor",
-      "ancient desert cave canyon",
-      "petra ancient architecture jordan",
-      "ancient greek temple ruins aerial",
-      "gothic abbey church interior dark"
+      "lighthouse sunrise calm ocean golden",
+      "open bible warm golden light",
+      "sunlight rays through clouds sky",
+      "praying hands warm peaceful light",
+      "calm ocean sunset golden horizon",
+      "peaceful mountains sunrise clouds",
+      "candle flame warm church peaceful",
+      "morning sunbeams forest nature calm"
     ],
     "queries_short": [
-      "ancient temple ruins aerial",
-      "old parchment candle dark",
-      "cathedral light rays dark",
-      "desert canyon sunset dramatic",
-      "candle flame dark church",
-      "ancient ruins columns shadow",
-      "jerusalem old city walls",
-      "medieval monastery corridor dark"
-    ],
-    "tags_obrigatorias": [
-      "ancient",
-      "ruins",
-      "cathedral",
-      "church",
-      "temple",
-      "desert",
-      "parchment",
-      "candle",
-      "monastery",
-      "jerusalem",
-      "manuscript",
-      "bible",
-      "archaeology",
-      "petra",
-      "cave",
-      "castle",
-      "abbey"
-    ],
-    "tags_bloqueadas_extras": [
-      "skyscraper",
-      "modern city",
-      "neon",
-      "car",
-      "traffic",
-      "modern tower",
-      "apartment",
-      "highway",
-      "office",
-      "laptop",
-      "smartphone",
-      "airplane",
-      "goat",
-      "animal",
-      "wildlife",
-      "sheep",
-      "deer",
-      "cow",
-      "horse",
-      "bird",
-      "student",
-      "man",
-      "woman",
-      "person",
-      "girl",
-      "boy",
-      "face",
-      "portrait",
-      "glasses",
-      "computer",
-      "monitor",
-      "desk",
-      "bookstore",
-      "modern library"
+      "lighthouse sunrise ocean golden",
+      "open bible warm light",
+      "sunbeams clouds golden sky",
+      "praying hands peaceful light",
+      "calm sea sunset golden",
+      "candle light warm peaceful",
+      "morning sunlight nature calm",
+      "church window sunlight rays"
     ],
     "duracao_min_clipe_seg": 5,
-    "largura_min_px": 720
+    "largura_min_px": 720,
+    "tags_bloqueadas_extras": [
+      "skateboard",
+      "neon",
+      "occult",
+      "tarot",
+      "skull",
+      "horror",
+      "dark mystery",
+      "spooky",
+      "ruins",
+      "war",
+      "traffic",
+      "nightclub",
+      "party",
+      "marina",
+      "yacht"
+    ]
   },
   "edicao": {
     "fps": 30,
-    "duracao_corte_longo_seg": 4.5,
-    "qtd_clipes_longo": 20,
-    "duracao_corte_short_seg": 3.5,
-    "qtd_clipes_short": 9,
-    "filtro_cor": "eq=contrast=1.18:brightness=-0.04:saturation=1.02",
+    "duracao_corte_longo_seg": 6.5,
+    "qtd_clipes_longo": 16,
+    "duracao_corte_short_seg": 5.0,
+    "qtd_clipes_short": 8,
+    "filtro_cor": "eq=contrast=1.06:brightness=0.02:saturation=1.08",
     "aplicar_vinheta": true,
     "fator_velocidade": 1.0,
     "marca_dagua": "assets/logo.png",
     "pasta_musicas": "assets/musicas",
-    "volume_musica_com_voz": 0.11,
-    "volume_musica_sem_voz": 0.42
+    "volume_musica_com_voz": 0.15,
+    "volume_musica_sem_voz": 0.45
   },
   "narracao": {
     "ativar_edge_tts": true,
-    "voz_edge_tts": "pt-BR-AntonioNeural",
+    "voz_edge_tts": "pt-BR-FranciscaNeural",
     "pasta_roteiros": "content/roteiros"
   },
   "legendas": {
     "ativar": true,
     "fonte": "DejaVu Sans",
-    "tamanho_short": 84,
-    "tamanho_longo": 56,
-    "max_palavras_short": 3,
+    "tamanho_short": 62,
+    "tamanho_longo": 48,
+    "max_palavras_short": 4,
     "max_palavras_longo": 6,
     "caixa_alta_short": true,
-    "karaoke_short": true,
     "cor_primaria": "&H00FFFFFF",
-    "cor_destaque": "&H0047C4FF",
     "cor_contorno": "&H00000000",
-    "margem_inferior_short": 620,
-    "margem_inferior_longo": 90
-  },
-  "thumbnail": {
-    "cor_destaque": "#E6A94C",
-    "selo": "SUBSOLO SAGRADO"
-  },
-  "roteiro": {
-    "diretrizes": "Explore história antiga, arqueologia bíblica e textos antigos reais com rigor histórico e ritmo de documentário. Alterne entre 6 pilares sem repetir o mesmo assunto seguido (NÃO repita Nag Hammadi): (1) descobertas arqueológicas bíblicas (Estela de Tel Dan, Túnel de Ezequias, Tanque de Siloé, muralhas de Jericó, inscrições em Jerusalém), (2) manuscritos e códices históricos (Rolos do Mar Morto, Códice Vaticano, Papiro Rylands, Septuaginta), (3) livros apócrifos e textos fora do cânone (Livro de Enoque, Livro dos Jubileus, Testamento de Salomão, Didaquê), (4) concílios e formação histórica da Bíblia (Niceia, Cartago, tradução da Vulgata por Jerônimo), (5) povos e impérios antigos da época bíblica (Essênios, Babilônia, Assírios, Rei Ciro, Herodes), (6) lugares sagrados e arquiteturas milenares (Igrejas escavadas de Lalibela, Petra, Monte Sinai, Mosteiro de Santa Catarina). REGRA DE PRONÚNCIA PARA ÁUDIO: escreva SEMPRE números por extenso ou arábicos ('século 4' ou 'século quarto', NUNCA 'século IV') e use sempre a grafia aportuguesada de nomes antigos para a narração sair limpa. Encerre com uma pergunta direta para gerar comentários (ex: 'Você já conhecia essa descoberta arqueológica? Comente abaixo').",
-    "exemplos_titulo": [
-      "A Inscrição de 2.800 Anos Que Comprovou a Casa de Davi na Arqueologia",
-      "O Túnel de Ezequias: A Obra Subterrânea de 533 Metros em Jerusalém",
-      "Lalibela: As 11 Igrejas Escavadas em Uma Única Rocha na Etiópia",
-      "Por Que os Essênios Esconderam os Rolos do Mar Morto em Cavernas",
-      "O Papiro Rylands: O Fragmento Mais Antigo do Novo Testamento"
-    ],
-    "palavras_evitar_titulo": [
-      "oculto",
-      "oculta",
-      "secreto",
-      "secreta",
-      "segredo",
-      "banido",
-      "misterioso",
-      "nag hammadi"
-    ]
+    "margem_inferior_short": 280,
+    "margem_inferior_longo": 70
   },
   "metadados": {
-    "descricao_rodape": "Inscreva-se no Subsolo Sagrado para descobrir a história dos manuscritos antigos, arqueologia bíblica e textos que atravessaram milênios.",
+    "titulo_padrao_longo": "Oração do Salmo 91 Para Acalmar o Coração e Proteger Sua Família",
+    "titulo_padrao_short": "Uma Palavra de Fé e Esperança Para Fortalecer Seu Dia",
+    "descricao_rodape": "Inscreva-se no Farol dos Salmos para receber orações diárias, salmos narrados e palavras da Bíblia que trazem paz, fé e esperança para a sua casa.\n\nSe esta oração tocou o seu coração, escreva Amém nos comentários e compartilhe com quem precisa ouvir hoje.",
+    "tags_base": [
+      "salmos",
+      "oração",
+      "palavra de deus",
+      "palavra de fé",
+      "mensagem da bíblia",
+      "salmo 91",
+      "salmo 23",
+      "oração da manhã",
+      "esperança",
+      "farol dos salmos"
+    ],
     "hashtags_shorts": [
       "#Shorts",
-      "#historia",
-      "#biblia",
-      "#arqueologia"
-    ],
-    "tags_base": [
-      "subsolo sagrado",
-      "arqueologia biblica",
-      "manuscritos do mar morto",
-      "historia antiga",
-      "biblia",
-      "apocrifos",
-      "descobertas arqueologicas"
+      "#salmos",
+      "#oracao",
+      "#palavradefe"
     ]
   }
 }
