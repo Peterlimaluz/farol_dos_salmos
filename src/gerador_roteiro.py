@@ -1,11 +1,12 @@
 """
-Gerador de Roteiros dedicado ao canal FAROL DOS SALMOS (Orações • Salmos • Palavra de Fé).
+Gerador de Roteiros v3.1 dedicado ao canal FAROL DOS SALMOS (Orações • Salmos • Palavra de Fé).
 
-Diferencia o Farol dos Salmos do Subsolo Sagrado:
-- PROÍBE tom de segredos, mistérios, curiosidades, teorias ou arqueologia clickbait.
-- Gera exclusivamente orações guiadas, salmos meditados, versículos bíblicos e palavras
-  de fé, consolo, esperança, gratidão e paz para o coração.
-- Mantém assinatura 100% compatível com `main.py` (`gerar_roteiro_automatico`).
+Compatível 100% com `main.py` v2 do Farol dos Salmos:
+- Retorna exatamente 4 valores: `(titulo, texto_narracao, descricao_unica, texto_thumb)`.
+- Usa cascata atualizada Gemini (`gemini-2.5-flash`, `gemini-2.5-flash-lite`, `gemini-3.5-flash-lite`,
+  `gemini-2.0-flash`) + fallback Groq (`llama-3.3-70b-versatile`, `llama-3.1-8b-instant`).
+- Bloqueia qualquer tom de segredos, mistérios, curiosidades ou arqueologia.
+- Inclui catálogo devocional curado de fallback para nunca falhar por limite temporário de API.
 """
 
 from __future__ import annotations
@@ -20,8 +21,14 @@ import requests
 
 GEMINI_MODELOS = (
     os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash",
-    "gemini-2.0-flash",
     "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-2.0-flash",
+)
+
+GROQ_MODELOS = (
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
 )
 
 PILARES_FE = [
@@ -76,8 +83,81 @@ TERMOS_PROIBIDOS_CURIOSIDADE = (
     "código secreto",
     "codigo secreto",
     "teoria",
-    "o que a igreja esconde",
 )
+
+CATALOGO_FALLBACK_SHORT: list[dict[str, str]] = [
+    {
+        "titulo": "Oração do Salmo 91 Para Proteger Sua Casa e Sua Família Hoje",
+        "texto_thumb": "SALMO 91 HOJE",
+        "descricao": "Receba esta oração inspirada no Salmo 91 para trazer paz, proteção e esperança para o seu lar. Escreva Amém nos comentários.",
+        "narracao": (
+            "Feche os olhos por um instante e receba esta palavra de paz. "
+            "No Salmo noventa e um, a Escritura nos lembra: aquele que habita no esconderijo do Altíssimo, à sombra do Onipotente descansará. "
+            "Senhor, neste momento eu entrego a minha casa, a minha família e cada preocupação que pesa no meu peito em Tuas mãos. "
+            "Guarda os nossos caminhos, acalma a ansiedade e renova a nossa esperança hoje. "
+            "Se esta oração falou ao seu coração, escreva Amém nos comentários e compartilhe com quem precisa de paz."
+        ),
+    },
+    {
+        "titulo": "Uma Palavra do Salmo 23 Para Acalmar o Coração Cansado",
+        "texto_thumb": "PAZ NO CORAÇÃO",
+        "descricao": "Uma breve meditação no Salmo 23 para renovar suas forças e lembrar que você não caminha sozinho. Deixe seu Amém.",
+        "narracao": (
+            "Se o seu coração hoje está cansado, escute esta promessa do Salmo vinte e três: "
+            "O Senhor é o meu pastor, nada me faltará. Ainda que eu ande pelo vale da sombra da morte, não temerei mal algum, porque Tu estás comigo. "
+            "Pai, restaura hoje as forças de quem está quase desistindo. Traz alívio para a mente agitada, direção para as decisões difíceis e paz verdadeira para o lar. "
+            "Receba essa bênção sobre a sua vida e digite Amém nos comentários."
+        ),
+    },
+    {
+        "titulo": "Oração da Manhã: Entregue Seus Planos nas Mãos de Deus",
+        "texto_thumb": "ORAÇÃO DA MANHÃ",
+        "descricao": "Comece o dia com fé e esperança com esta oração inspirada em Lamentações 3:22-23 e Salmo 5. Compartilhe com quem você ama.",
+        "narracao": (
+            "Antes que a correria do dia comece, entregue o seu caminho ao Senhor. "
+            "A Bíblia nos assegura que as misericórdias de Deus se renovam a cada manhã e grande é a Sua fidelidade. "
+            "Senhor, abençoa este novo dia, abre portas onde parece não haver saída, protege o nosso trabalho e guarda quem amamos de todo mal. "
+            "Que a Tua paz caminhe à nossa frente em cada passo. Se você crê, escreva Amém nos comentários."
+        ),
+    },
+    {
+        "titulo": "Não Temas: A Promessa de Isaías 41:10 Para Dias Difíceis",
+        "texto_thumb": "NÃO TEMAS",
+        "descricao": "Palavra bíblica de fé e coragem baseada em Isaías 41:10 para fortalecer sua alma em tempos difíceis.",
+        "narracao": (
+            "Quando o medo tentar falar mais alto hoje, lembre-se do que está escrito em Isaías quarenta e um, versículo dez: "
+            "Não temas, porque Eu sou contigo; não te assombres, porque Eu sou o teu Deus; Eu te fortaleço e te ajudo. "
+            "Senhor, sustenta agora quem atravessa uma tempestade silenciosa. Transforma o choro em esperança e a incerteza em confiança firme na Tua presença. "
+            "Receba esta palavra de fé hoje e escreva Amém nos comentários."
+        ),
+    },
+]
+
+CATALOGO_FALLBACK_LONGO: list[dict[str, str]] = [
+    {
+        "titulo": "Oração do Salmo 91 e Salmo 23 Para Acalmar a Ansiedade e Abençoar Seu Lar",
+        "texto_thumb": "SALMO 91 E 23",
+        "descricao": "Reserve alguns minutos de silêncio para ouvir esta oração guiada e meditação nos Salmos 91 e 23, pedindo paz, proteção e renovação para sua família.",
+        "narracao": (
+            "Respire fundo por um instante e deixe de lado, agora, o peso das preocupações que acompanharam o seu dia. "
+            "Este é um momento de silêncio, de fé e de descanso na presença de Deus. "
+            "Muitas vezes o coração se agita diante das incertezas, das contas, da saúde de quem amamos ou do cansaço acumulado. "
+            "Mas a Palavra de Deus continua sendo um farol seguro em meio à noite mais escura. "
+            "No Salmo noventa e um, somos convidados a confiar sem medo: aquele que habita no esconderijo do Altíssimo, à sombra do Onipotente descansará. "
+            "Direi do Senhor: Ele é o meu Deus, o meu refúgio, a minha fortaleza, e nEle confiarei. "
+            "Essa promessa não diz que nunca enfrentaremos ventos fortes, mas garante que não atravessaremos nenhum vale sozinhos. "
+            "E o Salmo vinte e três completa esse consolo dizendo: O Senhor é o meu pastor, nada me faltará. "
+            "Ele refrigera a minha alma e me guia pelas veredas da justiça por amor do Seu nome. "
+            "Quero convidar você a unir o seu coração em oração comigo agora. "
+            "Senhor nosso Deus, Pai de misericórdia e paz, nós colocamos diante de Ti cada pessoa que está ouvindo esta oração neste momento. "
+            "Tu conheces as lutas silenciosas, as lágrimas escondidas e os pedidos que ainda não foram ditos em voz alta. "
+            "Estende a Tua mão poderosa sobre este lar. Traz cura onde há dor, provisão onde há escassez, reconciliação onde há distância e serenidade onde a ansiedade tem roubado o sono. "
+            "Livra esta família de todo mal, fortalece a fé de quem estava quase sem forças e acende novamente a chama da esperança. "
+            "Nós Te agradecemos porque a Tua graça nos basta e a Tua fidelidade permanece para sempre. "
+            "Em nome de Jesus, amém. Se esta oração trouxe paz ao seu coração, escreva Amém nos comentários e envie este vídeo para alguém que precisa ouvir uma palavra de fé hoje."
+        ),
+    }
+]
 
 
 def _extrair_json(texto: str) -> dict[str, Any]:
@@ -121,6 +201,7 @@ def _chamar_gemini(prompt: str, api_key: str) -> str:
         try:
             resp = requests.post(url, params={"key": api_key}, json=payload, timeout=45)
             if resp.status_code != 200:
+                print(f"    [AVISO Gemini {modelo}] HTTP {resp.status_code}")
                 continue
             data = resp.json()
             cands = data.get("candidates", [])
@@ -128,55 +209,75 @@ def _chamar_gemini(prompt: str, api_key: str) -> str:
                 parts = cands[0].get("content", {}).get("parts", [])
                 if isinstance(parts, list) and parts:
                     return str(parts[0].get("text", ""))
-        except Exception:
+        except Exception as exc:
+            print(f"    [AVISO Gemini {modelo}] {exc}")
             continue
     return ""
 
 
 def _chamar_groq(prompt: str, api_key: str) -> str:
-    try:
-        resp = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={
-                "Authorization": f"Bearer {api_key}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": "llama-3.3-70b-versatile",
-                "messages": [{"role": "user", "content": prompt}],
-                "temperature": 0.75,
-            },
-            timeout=45,
-        )
-        if resp.status_code != 200:
-            return ""
-        data = resp.json()
-        choices = data.get("choices", [])
-        if isinstance(choices, list) and choices:
-            return str(choices[0].get("message", {}).get("content", ""))
-    except Exception:
-        return ""
+    for modelo in GROQ_MODELOS:
+        try:
+            resp = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={
+                    "Authorization": f"Bearer {api_key}",
+                    "Content-Type": "application/json",
+                },
+                json={
+                    "model": modelo,
+                    "messages": [{"role": "user", "content": prompt}],
+                    "temperature": 0.75,
+                },
+                timeout=45,
+            )
+            if resp.status_code != 200:
+                print(f"    [AVISO Groq {modelo}] HTTP {resp.status_code}")
+                continue
+            data = resp.json()
+            choices = data.get("choices", [])
+            if isinstance(choices, list) and choices:
+                return str(choices[0].get("message", {}).get("content", ""))
+        except Exception as exc:
+            print(f"    [AVISO Groq {modelo}] {exc}")
+            continue
     return ""
+
+
+def _fallback_curado(
+    eh_short: bool,
+    titulos_ja_usados: list[str] | None = None,
+) -> tuple[str, str, str, str]:
+    usados = {(t or "").strip().lower() for t in (titulos_ja_usados or [])}
+    lista = CATALOGO_FALLBACK_SHORT if eh_short else CATALOGO_FALLBACK_LONGO
+    livres = [item for item in lista if item["titulo"].strip().lower() not in usados]
+    escolhido = random.choice(livres if livres else lista)
+    return (
+        escolhido["titulo"],
+        escolhido["narracao"],
+        escolhido["descricao"],
+        escolhido["texto_thumb"],
+    )
 
 
 def gerar_roteiro_automatico(
     cfg: dict[str, Any],
     formato: str = "shorts",
     titulos_ja_usados: list[str] | None = None,
-) -> tuple[str | None, str | None]:
+) -> tuple[str | None, str | None, str | None, str | None]:
     """
     Gera um roteiro devocional (Oração, Salmo ou Palavra de Fé e Esperança)
-    para o Farol dos Salmos, bloqueando qualquer desvio para curiosidades/segredos.
+    retornando exatamente 4 valores: `(titulo, texto_narracao, descricao_unica, texto_thumb)`.
     """
-    gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
-    groq_key = os.getenv("GROQ_API_KEY", "").strip()
-    if not gemini_key and not groq_key:
-        print(" [AVISO] GEMINI_API_KEY e GROQ_API_KEY não definidas.")
-        return None, None
-
     canal_cfg = cfg.get("canal", {}) if isinstance(cfg.get("canal"), dict) else {}
     canal_nome = str(canal_cfg.get("nome", "Farol dos Salmos"))
     eh_short = formato == "shorts"
+
+    gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
+    groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    if not gemini_key and not groq_key:
+        print("    [AVISO] Sem GEMINI_API_KEY/GROQ_API_KEY — usando oração curada de fallback.")
+        return _fallback_curado(eh_short, titulos_ja_usados)
 
     pilar_id, pilar_desc, pilar_refs = random.choice(PILARES_FE)
 
@@ -208,18 +309,20 @@ def gerar_roteiro_automatico(
         f"Você é o escritor devocional do canal '{canal_nome}' (Orações • Salmos • Palavra de Fé).\n"
         f"Sua missão é levar paz, esperança, fé cristã genuína, oração e a Palavra da Bíblia às pessoas.\n"
         f"Tema sorteado hoje ({pilar_id}): {pilar_desc}\n"
-        f"Referências sugeridas (escolha uma ou outra passagem bíblica real): {pilar_refs}\n"
+        f"Referências sugeridas (escolha uma passagem bíblica real): {pilar_refs}\n"
         f"Idioma: Português do Brasil, acolhedor, humano, sereno e reverente.\n"
         f"{regras_tamanho}\n"
         f"{evitar}\n"
         f"PROIBIÇÕES ABSOLUTAS:\n"
         f"- NUNCA use tom de curiosidade, mistério, segredo oculto, arqueologia ou sensacionalismo.\n"
         f"- NUNCA use palavras como 'segredo', 'mistério', 'ninguém te contou', 'oculto', 'proibido' ou 'curiosidade'.\n"
-        f"- Não invente versículos falsos: cite apenas passagens reais da Bíblia (Salmos, Evangelhos, Isaías, Provérbios, etc.).\n"
-        f"- O título deve ter no máximo 72 caracteres, transmitir fé, paz ou oração (sem aspas e sem < ou >).\n"
+        f"- Cite apenas passagens reais da Bíblia.\n"
+        f"- O título deve ter no máximo 72 caracteres, transmitir fé, paz ou oração.\n"
+        f"- 'texto_thumb' deve ter de 2 a 4 palavras em MAIÚSCULAS para a capa (ex.: 'SALMO 91 HOJE', 'PAZ NO CORAÇÃO').\n"
+        f"- 'descricao' deve ter 2 frases acolhedoras convidando a comentar 'Amém'.\n"
         f"- A narração deve ser texto corrido pronto para leitura em voz alta (sem colchetes, sem asteriscos, sem emojis).\n"
         f"- Responda APENAS com um JSON válido neste formato exato:\n"
-        f'{{"titulo": "...", "narracao": "..."}}'
+        f'{{"titulo": "...", "narracao": "...", "descricao": "...", "texto_thumb": "..."}}'
     )
 
     for tentativa in range(1, 4):
@@ -230,15 +333,20 @@ def gerar_roteiro_automatico(
         parsed = _extrair_json(texto_resp)
         titulo = str(parsed.get("titulo", "")).strip()
         narracao = str(parsed.get("narracao", "")).strip()
+        descricao = str(parsed.get("descricao", "")).strip() or (
+            f"{titulo}. Receba esta palavra de fé e esperança e escreva Amém nos comentários."
+        )
+        texto_thumb = str(parsed.get("texto_thumb", "")).strip().upper() or "PALAVRA DE FÉ"
 
         if len(titulo) < 10 or len(narracao) < 60:
             print(f"    [AVISO] Tentativa {tentativa}: retorno curto ou inválido.")
             continue
 
         if _contem_tom_curiosidade(titulo, narracao):
-            print(f"    [BLOQUEADO] Tentativa {tentativa} caiu em tom de curiosidade/segredo ('{titulo}'). Regenerando...")
+            print(f"    [BLOQUEADO] Tentativa {tentativa} caiu em tom de curiosidade ('{titulo}'). Regenerando...")
             continue
 
-        return titulo, narracao
+        return titulo, narracao, descricao, texto_thumb
 
-    return None, None
+    print("    [FALLBACK] APIs indisponíveis no momento — usando oração devocional curada.")
+    return _fallback_curado(eh_short, titulos_ja_usados)
