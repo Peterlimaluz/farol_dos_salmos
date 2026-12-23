@@ -669,6 +669,25 @@
         "pixabay_241748"
       ],
       "atualizado_em": "2026-12-23T11:58:35.672508"
+    },
+    "shorts_20261223_170406": {
+      "formato": "shorts",
+      "titulo": "A Bênção de Deus Sobre o Seu Lar e Sua Família Hoje",
+      "status": "postado",
+      "youtube_id": "crIfuw7wRtU",
+      "url_youtube": "https://youtu.be/crIfuw7wRtU",
+      "clipes_ids": [
+        "pixabay_68737",
+        "pixabay_192357",
+        "pixabay_229476",
+        "pixabay_37900",
+        "pixabay_16833",
+        "pixabay_288825",
+        "pixabay_68740",
+        "pixabay_271161",
+        "pixabay_89819"
+      ],
+      "atualizado_em": "2026-12-23T17:05:40.582434"
     }
   },
   "clipes_usados": {
@@ -3401,6 +3420,69 @@
       "query": "praying hands warm peaceful light",
       "pagina_origem": "https://pixabay.com/videos/id-241748/",
       "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_68737": {
+      "fonte": "pixabay",
+      "id": "68737",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-68737/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_192357": {
+      "fonte": "pixabay",
+      "id": "192357",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-192357/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_229476": {
+      "fonte": "pixabay",
+      "id": "229476",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-229476/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_37900": {
+      "fonte": "pixabay",
+      "id": "37900",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-37900/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_16833": {
+      "fonte": "pixabay",
+      "id": "16833",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-16833/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_288825": {
+      "fonte": "pixabay",
+      "id": "288825",
+      "query": "candle light warm peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-288825/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_68740": {
+      "fonte": "pixabay",
+      "id": "68740",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-68740/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_271161": {
+      "fonte": "pixabay",
+      "id": "271161",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-271161/",
+      "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "pixabay_89819": {
+      "fonte": "pixabay",
+      "id": "89819",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-89819/",
+      "usado_em": "2026-12-23T17:05:40.201122"
     }
   },
   "roteiros_usados": [
