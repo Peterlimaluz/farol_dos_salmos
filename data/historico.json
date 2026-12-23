@@ -640,6 +640,35 @@
         "pixabay_189813"
       ],
       "atualizado_em": "2026-12-22T22:04:54.597883"
+    },
+    "longo_20261223_115424": {
+      "formato": "longo",
+      "titulo": "Abrigo Seguro: A Palavra de Paz Para Sua Família",
+      "status": "postado",
+      "youtube_id": "f7TfAr1zKLw",
+      "url_youtube": "https://youtu.be/f7TfAr1zKLw",
+      "clipes_ids": [
+        "pixabay_317788",
+        "pixabay_62249",
+        "pixabay_220347",
+        "pixabay_112083",
+        "pixabay_383541",
+        "pixabay_53895",
+        "pixabay_172813",
+        "pixabay_50726",
+        "pixabay_137701",
+        "pixabay_220345",
+        "pixabay_305660",
+        "pixabay_93611",
+        "pixabay_2950",
+        "pixabay_157490",
+        "pixabay_107682",
+        "pixabay_46637",
+        "pixabay_147898",
+        "pixabay_22059",
+        "pixabay_241748"
+      ],
+      "atualizado_em": "2026-12-23T11:58:35.672508"
     }
   },
   "clipes_usados": {
@@ -3239,6 +3268,139 @@
       "query": "cathedral light rays dark",
       "pagina_origem": "https://pixabay.com/videos/id-189813/",
       "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_317788": {
+      "fonte": "pixabay",
+      "id": "317788",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-317788/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_62249": {
+      "fonte": "pixabay",
+      "id": "62249",
+      "query": "lighthouse sunrise calm ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-62249/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_220347": {
+      "fonte": "pixabay",
+      "id": "220347",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-220347/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_112083": {
+      "fonte": "pixabay",
+      "id": "112083",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-112083/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_383541": {
+      "fonte": "pixabay",
+      "id": "383541",
+      "query": "lighthouse sunrise calm ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-383541/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_53895": {
+      "fonte": "pixabay",
+      "id": "53895",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-53895/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_172813": {
+      "fonte": "pixabay",
+      "id": "172813",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-172813/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_50726": {
+      "fonte": "pixabay",
+      "id": "50726",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-50726/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_137701": {
+      "fonte": "pixabay",
+      "id": "137701",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-137701/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_220345": {
+      "fonte": "pixabay",
+      "id": "220345",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-220345/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_305660": {
+      "fonte": "pixabay",
+      "id": "305660",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-305660/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_93611": {
+      "fonte": "pixabay",
+      "id": "93611",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-93611/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_2950": {
+      "fonte": "pixabay",
+      "id": "2950",
+      "query": "lighthouse sunrise calm ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-2950/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_157490": {
+      "fonte": "pixabay",
+      "id": "157490",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-157490/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_107682": {
+      "fonte": "pixabay",
+      "id": "107682",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-107682/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_46637": {
+      "fonte": "pixabay",
+      "id": "46637",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-46637/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_147898": {
+      "fonte": "pixabay",
+      "id": "147898",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-147898/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_22059": {
+      "fonte": "pixabay",
+      "id": "22059",
+      "query": "lighthouse sunrise calm ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-22059/",
+      "usado_em": "2026-12-23T11:58:35.668364"
+    },
+    "pixabay_241748": {
+      "fonte": "pixabay",
+      "id": "241748",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-241748/",
+      "usado_em": "2026-12-23T11:58:35.668364"
     }
   },
   "roteiros_usados": [
