@@ -620,6 +620,26 @@
         "pixabay_228930"
       ],
       "atualizado_em": "2026-12-22T17:12:37.317225"
+    },
+    "shorts_20261222_220359": {
+      "formato": "shorts",
+      "titulo": "O Livro dos Jubileus e a Cronologia Omitida da Criação",
+      "status": "postado",
+      "youtube_id": "UrLm8qol8VA",
+      "url_youtube": "https://youtu.be/UrLm8qol8VA",
+      "clipes_ids": [
+        "pixabay_183948",
+        "pixabay_186588",
+        "pixabay_221180",
+        "pixabay_71431",
+        "pixabay_34238",
+        "pixabay_227318",
+        "pixabay_275593",
+        "pixabay_53834",
+        "pixabay_138497",
+        "pixabay_189813"
+      ],
+      "atualizado_em": "2026-12-22T22:04:54.597883"
     }
   },
   "clipes_usados": {
@@ -3149,6 +3169,76 @@
       "query": "cathedral light rays dark",
       "pagina_origem": "https://pixabay.com/videos/id-228930/",
       "usado_em": "2026-12-22T17:12:37.314483"
+    },
+    "pixabay_183948": {
+      "fonte": "pixabay",
+      "id": "183948",
+      "query": "cathedral light rays dark",
+      "pagina_origem": "https://pixabay.com/videos/id-183948/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_186588": {
+      "fonte": "pixabay",
+      "id": "186588",
+      "query": "cathedral light rays dark",
+      "pagina_origem": "https://pixabay.com/videos/id-186588/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_221180": {
+      "fonte": "pixabay",
+      "id": "221180",
+      "query": "cathedral light rays dark",
+      "pagina_origem": "https://pixabay.com/videos/id-221180/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_71431": {
+      "fonte": "pixabay",
+      "id": "71431",
+      "query": "old parchment candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-71431/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_34238": {
+      "fonte": "pixabay",
+      "id": "34238",
+      "query": "cathedral light rays dark",
+      "pagina_origem": "https://pixabay.com/videos/id-34238/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_227318": {
+      "fonte": "pixabay",
+      "id": "227318",
+      "query": "cathedral light rays dark",
+      "pagina_origem": "https://pixabay.com/videos/id-227318/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_275593": {
+      "fonte": "pixabay",
+      "id": "275593",
+      "query": "desert canyon sunset dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-275593/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_53834": {
+      "fonte": "pixabay",
+      "id": "53834",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-53834/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_138497": {
+      "fonte": "pixabay",
+      "id": "138497",
+      "query": "medieval monastery corridor dark",
+      "pagina_origem": "https://pixabay.com/videos/id-138497/",
+      "usado_em": "2026-12-22T22:04:54.595317"
+    },
+    "pixabay_189813": {
+      "fonte": "pixabay",
+      "id": "189813",
+      "query": "cathedral light rays dark",
+      "pagina_origem": "https://pixabay.com/videos/id-189813/",
+      "usado_em": "2026-12-22T22:04:54.595317"
     }
   },
   "roteiros_usados": [
