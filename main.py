@@ -4,6 +4,7 @@ import os
 import shutil
 from datetime import datetime
 from dotenv import load_dotenv
+from src.agente_visual_tematico import capturar_midia_tematica
 
 from src.config_loader import carregar_config
 from src.database import (
@@ -153,10 +154,15 @@ def executar_agente(modo: str = "auto", dry_run: bool = False):
         qtd_clipes_necessarios = max(4, math.ceil(duracao_audio / duracao_corte) + 1)
         print(f" -> Duração da narração: {duracao_audio:.1f}s | Clipes necessários: {qtd_clipes_necessarios}")
 
-        clipes = capturar_clipes(cfg, formato=formato, qtd_desejada=qtd_clipes_necessarios)
-        if not clipes:
-            print("[ERRO] Nenhum clipe aprovado no filtro visual. Verifique PEXELS_API_KEY / PIXABAY_API_KEY.")
-            return
+        clipes, creditos_visuais = capturar_midia_tematica(
+            titulo=titulo,
+            roteiro=texto_narracao,
+            cfg=cfg,
+            formato=formato,
+            qtd_desejada=qtd_clipes_necessarios,
+        )
+        if len(clipes) < 3:
+            clipes.extend(capturar_clipes(cfg, formato=formato, qtd_desejada=qtd_clipes_necessarios))
 
         producao_id = f"{formato}_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
         saida_final = os.path.join(TEMP_DIR, f"{producao_id}.mp4")
