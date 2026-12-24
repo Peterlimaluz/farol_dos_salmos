@@ -688,6 +688,19 @@
         "pixabay_89819"
       ],
       "atualizado_em": "2026-12-23T17:05:40.582434"
+    },
+    "shorts_20261223_220418": {
+      "formato": "shorts",
+      "titulo": "A Bênção de Deus Sobre o Seu Lar e Sua Família",
+      "status": "postado",
+      "youtube_id": "cBjvCCKOeZU",
+      "url_youtube": "https://youtu.be/cBjvCCKOeZU",
+      "clipes_ids": [
+        "wikimedia_ken_burns_wikimedia_77459404",
+        "wikimedia_ken_burns_wikimedia_77459433",
+        "wikimedia_ken_burns_wikimedia_77459369"
+      ],
+      "atualizado_em": "2026-12-23T22:04:56.233997"
     }
   },
   "clipes_usados": {
@@ -3483,6 +3496,27 @@
       "query": "sunbeams clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-89819/",
       "usado_em": "2026-12-23T17:05:40.201122"
+    },
+    "wikimedia_ken_burns_wikimedia_77459404": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_77459404",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-23T22:04:56.230196"
+    },
+    "wikimedia_ken_burns_wikimedia_77459433": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_77459433",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-23T22:04:56.230196"
+    },
+    "wikimedia_ken_burns_wikimedia_77459369": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_77459369",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-23T22:04:56.230196"
     }
   },
   "roteiros_usados": [
