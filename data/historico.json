@@ -701,6 +701,42 @@
         "wikimedia_ken_burns_wikimedia_77459369"
       ],
       "atualizado_em": "2026-12-23T22:04:56.233997"
+    },
+    "longo_20261224_100514": {
+      "formato": "longo",
+      "titulo": "Entregue Suas Preocupações e Durma em Paz Esta Noite",
+      "status": "postado",
+      "youtube_id": "yznM_8xMwP8",
+      "url_youtube": "https://youtu.be/yznM_8xMwP8",
+      "clipes_ids": [
+        "pixabay_230410",
+        "pixabay_123304",
+        "pixabay_262215",
+        "pixabay_365737",
+        "pixabay_318180",
+        "pixabay_367528",
+        "pixabay_138891",
+        "pixabay_7102",
+        "pixabay_197529",
+        "pixabay_31177",
+        "pixabay_319413",
+        "pixabay_275875",
+        "pixabay_6574",
+        "pixabay_261926",
+        "pixabay_201574",
+        "pixabay_16163",
+        "pixabay_233867",
+        "pixabay_347076",
+        "pixabay_382582",
+        "pixabay_18390",
+        "pixabay_297300",
+        "pixabay_262329",
+        "pixabay_330102",
+        "pixabay_369110",
+        "pixabay_178704",
+        "pixabay_217850"
+      ],
+      "atualizado_em": "2026-12-24T10:09:34.793369"
     }
   },
   "clipes_usados": {
@@ -3517,6 +3553,188 @@
       "query": "",
       "pagina_origem": "",
       "usado_em": "2026-12-23T22:04:56.230196"
+    },
+    "pixabay_230410": {
+      "fonte": "pixabay",
+      "id": "230410",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-230410/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_123304": {
+      "fonte": "pixabay",
+      "id": "123304",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-123304/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_262215": {
+      "fonte": "pixabay",
+      "id": "262215",
+      "query": "lighthouse sunrise calm ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-262215/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_365737": {
+      "fonte": "pixabay",
+      "id": "365737",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-365737/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_318180": {
+      "fonte": "pixabay",
+      "id": "318180",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-318180/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_367528": {
+      "fonte": "pixabay",
+      "id": "367528",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-367528/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_138891": {
+      "fonte": "pixabay",
+      "id": "138891",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-138891/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_7102": {
+      "fonte": "pixabay",
+      "id": "7102",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-7102/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_197529": {
+      "fonte": "pixabay",
+      "id": "197529",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-197529/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_31177": {
+      "fonte": "pixabay",
+      "id": "31177",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-31177/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_319413": {
+      "fonte": "pixabay",
+      "id": "319413",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-319413/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_275875": {
+      "fonte": "pixabay",
+      "id": "275875",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-275875/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_6574": {
+      "fonte": "pixabay",
+      "id": "6574",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-6574/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_261926": {
+      "fonte": "pixabay",
+      "id": "261926",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-261926/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_201574": {
+      "fonte": "pixabay",
+      "id": "201574",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-201574/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_16163": {
+      "fonte": "pixabay",
+      "id": "16163",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-16163/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_233867": {
+      "fonte": "pixabay",
+      "id": "233867",
+      "query": "lighthouse sunrise calm ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-233867/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_347076": {
+      "fonte": "pixabay",
+      "id": "347076",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-347076/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_382582": {
+      "fonte": "pixabay",
+      "id": "382582",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-382582/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_18390": {
+      "fonte": "pixabay",
+      "id": "18390",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-18390/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_297300": {
+      "fonte": "pixabay",
+      "id": "297300",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-297300/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_262329": {
+      "fonte": "pixabay",
+      "id": "262329",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-262329/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_330102": {
+      "fonte": "pixabay",
+      "id": "330102",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-330102/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_369110": {
+      "fonte": "pixabay",
+      "id": "369110",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-369110/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_178704": {
+      "fonte": "pixabay",
+      "id": "178704",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-178704/",
+      "usado_em": "2026-12-24T10:09:34.790615"
+    },
+    "pixabay_217850": {
+      "fonte": "pixabay",
+      "id": "217850",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-217850/",
+      "usado_em": "2026-12-24T10:09:34.790615"
     }
   },
   "roteiros_usados": [
