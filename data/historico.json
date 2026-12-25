@@ -814,6 +814,23 @@
         "pixabay_89167"
       ],
       "atualizado_em": "2026-12-25T10:09:27.484340"
+    },
+    "shorts_20261225_170408": {
+      "formato": "shorts",
+      "titulo": "Sob a Proteção do Altíssimo Para Sua Casa",
+      "status": "postado",
+      "youtube_id": "HDBEtFZBJiY",
+      "url_youtube": "https://youtu.be/HDBEtFZBJiY",
+      "clipes_ids": [
+        "pixabay_233622",
+        "pixabay_134241",
+        "pixabay_1973",
+        "pixabay_41282",
+        "pixabay_136779",
+        "pixabay_42565",
+        "pixabay_21196"
+      ],
+      "atualizado_em": "2026-12-25T17:05:00.052656"
     }
   },
   "clipes_usados": {
@@ -4141,6 +4158,55 @@
       "query": "sunlight rays through clouds sky",
       "pagina_origem": "https://pixabay.com/videos/id-89167/",
       "usado_em": "2026-12-25T10:09:27.480291"
+    },
+    "pixabay_233622": {
+      "fonte": "pixabay",
+      "id": "233622",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-233622/",
+      "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_134241": {
+      "fonte": "pixabay",
+      "id": "134241",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-134241/",
+      "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_1973": {
+      "fonte": "pixabay",
+      "id": "1973",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-1973/",
+      "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_41282": {
+      "fonte": "pixabay",
+      "id": "41282",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-41282/",
+      "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_136779": {
+      "fonte": "pixabay",
+      "id": "136779",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-136779/",
+      "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_42565": {
+      "fonte": "pixabay",
+      "id": "42565",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-42565/",
+      "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_21196": {
+      "fonte": "pixabay",
+      "id": "21196",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-21196/",
+      "usado_em": "2026-12-25T17:05:00.048252"
     }
   },
   "roteiros_usados": [
