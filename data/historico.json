@@ -754,6 +754,24 @@
         "pixabay_57803"
       ],
       "atualizado_em": "2026-12-24T17:05:23.009727"
+    },
+    "shorts_20261224_220356": {
+      "formato": "shorts",
+      "titulo": "Deus Não Te Abandona na Tempestade",
+      "status": "postado",
+      "youtube_id": "cmlQKd-w0Ok",
+      "url_youtube": "https://youtu.be/cmlQKd-w0Ok",
+      "clipes_ids": [
+        "pixabay_297745",
+        "pixabay_2949",
+        "pixabay_349006",
+        "pixabay_302405",
+        "pixabay_258795",
+        "pixabay_264968",
+        "pixabay_3328",
+        "pixabay_335217"
+      ],
+      "atualizado_em": "2026-12-24T22:04:48.807751"
     }
   },
   "clipes_usados": {
@@ -3801,6 +3819,62 @@
       "query": "morning sunlight nature calm",
       "pagina_origem": "https://pixabay.com/videos/id-57803/",
       "usado_em": "2026-12-24T17:05:23.005492"
+    },
+    "pixabay_297745": {
+      "fonte": "pixabay",
+      "id": "297745",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-297745/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_2949": {
+      "fonte": "pixabay",
+      "id": "2949",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-2949/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_349006": {
+      "fonte": "pixabay",
+      "id": "349006",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-349006/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_302405": {
+      "fonte": "pixabay",
+      "id": "302405",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-302405/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_258795": {
+      "fonte": "pixabay",
+      "id": "258795",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-258795/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_264968": {
+      "fonte": "pixabay",
+      "id": "264968",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-264968/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_3328": {
+      "fonte": "pixabay",
+      "id": "3328",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-3328/",
+      "usado_em": "2026-12-24T22:04:48.805326"
+    },
+    "pixabay_335217": {
+      "fonte": "pixabay",
+      "id": "335217",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-335217/",
+      "usado_em": "2026-12-24T22:04:48.805326"
     }
   },
   "roteiros_usados": [
