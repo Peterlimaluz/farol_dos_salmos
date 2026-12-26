@@ -866,6 +866,26 @@
         "wikimedia_ken_burns_wikimedia_134030731"
       ],
       "atualizado_em": "2026-12-26T10:06:29.503060"
+    },
+    "shorts_20261226_170422": {
+      "formato": "shorts",
+      "titulo": "Deus Caminha Com Você na Dor",
+      "status": "postado",
+      "youtube_id": "761V2lxHR60",
+      "url_youtube": "https://youtu.be/761V2lxHR60",
+      "clipes_ids": [
+        "wikimedia_ken_burns_wikimedia_123932250",
+        "pixabay_63427",
+        "pixabay_190960",
+        "pixabay_201308",
+        "pixabay_112957",
+        "pixabay_3186",
+        "pixabay_189575",
+        "pixabay_302098",
+        "pixabay_133431",
+        "pixabay_189814"
+      ],
+      "atualizado_em": "2026-12-26T17:05:59.679957"
     }
   },
   "clipes_usados": {
@@ -4347,6 +4367,76 @@
       "query": "",
       "pagina_origem": "",
       "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_123932250": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_123932250",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_63427": {
+      "fonte": "pixabay",
+      "id": "63427",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-63427/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_190960": {
+      "fonte": "pixabay",
+      "id": "190960",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-190960/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_201308": {
+      "fonte": "pixabay",
+      "id": "201308",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-201308/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_112957": {
+      "fonte": "pixabay",
+      "id": "112957",
+      "query": "open bible warm light",
+      "pagina_origem": "https://pixabay.com/videos/id-112957/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_3186": {
+      "fonte": "pixabay",
+      "id": "3186",
+      "query": "open bible warm light",
+      "pagina_origem": "https://pixabay.com/videos/id-3186/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_189575": {
+      "fonte": "pixabay",
+      "id": "189575",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-189575/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_302098": {
+      "fonte": "pixabay",
+      "id": "302098",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-302098/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_133431": {
+      "fonte": "pixabay",
+      "id": "133431",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-133431/",
+      "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_189814": {
+      "fonte": "pixabay",
+      "id": "189814",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-189814/",
+      "usado_em": "2026-12-26T17:05:59.675492"
     }
   },
   "roteiros_usados": [
