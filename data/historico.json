@@ -831,6 +831,24 @@
         "pixabay_21196"
       ],
       "atualizado_em": "2026-12-25T17:05:00.052656"
+    },
+    "shorts_20261225_220358": {
+      "formato": "shorts",
+      "titulo": "Sua Âncora na Tempestade: Deus Está Com Você",
+      "status": "postado",
+      "youtube_id": "i5AeMuKa2qY",
+      "url_youtube": "https://youtu.be/i5AeMuKa2qY",
+      "clipes_ids": [
+        "pixabay_49498",
+        "pixabay_281304",
+        "pixabay_185092",
+        "pixabay_283591",
+        "pixabay_335443",
+        "pixabay_250805",
+        "pixabay_238507",
+        "pixabay_294101"
+      ],
+      "atualizado_em": "2026-12-25T22:05:25.386772"
     }
   },
   "clipes_usados": {
@@ -4207,6 +4225,62 @@
       "query": "sunbeams clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-21196/",
       "usado_em": "2026-12-25T17:05:00.048252"
+    },
+    "pixabay_49498": {
+      "fonte": "pixabay",
+      "id": "49498",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-49498/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_281304": {
+      "fonte": "pixabay",
+      "id": "281304",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-281304/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_185092": {
+      "fonte": "pixabay",
+      "id": "185092",
+      "query": "open bible warm light",
+      "pagina_origem": "https://pixabay.com/videos/id-185092/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_283591": {
+      "fonte": "pixabay",
+      "id": "283591",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-283591/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_335443": {
+      "fonte": "pixabay",
+      "id": "335443",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-335443/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_250805": {
+      "fonte": "pixabay",
+      "id": "250805",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-250805/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_238507": {
+      "fonte": "pixabay",
+      "id": "238507",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-238507/",
+      "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "pixabay_294101": {
+      "fonte": "pixabay",
+      "id": "294101",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-294101/",
+      "usado_em": "2026-12-25T22:05:25.382392"
     }
   },
   "roteiros_usados": [
