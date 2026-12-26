@@ -849,6 +849,23 @@
         "pixabay_294101"
       ],
       "atualizado_em": "2026-12-25T22:05:25.386772"
+    },
+    "longo_20261226_100454": {
+      "formato": "longo",
+      "titulo": "A Promessa de Paz e Saúde Para o Seu Lar",
+      "status": "postado",
+      "youtube_id": "25RwTivQqXc",
+      "url_youtube": "https://youtu.be/25RwTivQqXc",
+      "clipes_ids": [
+        "wikimedia_ken_burns_wikimedia_146315342",
+        "wikimedia_ken_burns_wikimedia_146315385",
+        "wikimedia_ken_burns_wikimedia_146315408",
+        "wikimedia_ken_burns_wikimedia_134030727",
+        "wikimedia_ken_burns_wikimedia_134030728",
+        "wikimedia_ken_burns_wikimedia_134030726",
+        "wikimedia_ken_burns_wikimedia_134030731"
+      ],
+      "atualizado_em": "2026-12-26T10:06:29.503060"
     }
   },
   "clipes_usados": {
@@ -4281,6 +4298,55 @@
       "query": "calm sea sunset golden",
       "pagina_origem": "https://pixabay.com/videos/id-294101/",
       "usado_em": "2026-12-25T22:05:25.382392"
+    },
+    "wikimedia_ken_burns_wikimedia_146315342": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_146315342",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_146315385": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_146315385",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_146315408": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_146315408",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_134030727": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_134030727",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_134030728": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_134030728",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_134030726": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_134030726",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
+    },
+    "wikimedia_ken_burns_wikimedia_134030731": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_134030731",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-26T10:06:29.500363"
     }
   },
   "roteiros_usados": [
