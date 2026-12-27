@@ -886,6 +886,24 @@
         "pixabay_189814"
       ],
       "atualizado_em": "2026-12-26T17:05:59.679957"
+    },
+    "shorts_20261226_220404": {
+      "formato": "shorts",
+      "titulo": "Descanso Para a Sua Alma: Encontre Paz em Deus Hoje",
+      "status": "postado",
+      "youtube_id": "uJ9GhjP57TE",
+      "url_youtube": "https://youtu.be/uJ9GhjP57TE",
+      "clipes_ids": [
+        "pixabay_282421",
+        "pixabay_262918",
+        "pixabay_326715",
+        "pixabay_169436",
+        "pixabay_122355",
+        "pixabay_167714",
+        "pixabay_182969",
+        "pixabay_91384"
+      ],
+      "atualizado_em": "2026-12-26T22:04:59.821856"
     }
   },
   "clipes_usados": {
@@ -4437,6 +4455,62 @@
       "query": "church window sunlight rays",
       "pagina_origem": "https://pixabay.com/videos/id-189814/",
       "usado_em": "2026-12-26T17:05:59.675492"
+    },
+    "pixabay_282421": {
+      "fonte": "pixabay",
+      "id": "282421",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-282421/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_262918": {
+      "fonte": "pixabay",
+      "id": "262918",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-262918/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_326715": {
+      "fonte": "pixabay",
+      "id": "326715",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-326715/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_169436": {
+      "fonte": "pixabay",
+      "id": "169436",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-169436/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_122355": {
+      "fonte": "pixabay",
+      "id": "122355",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-122355/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_167714": {
+      "fonte": "pixabay",
+      "id": "167714",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-167714/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_182969": {
+      "fonte": "pixabay",
+      "id": "182969",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-182969/",
+      "usado_em": "2026-12-26T22:04:59.809332"
+    },
+    "pixabay_91384": {
+      "fonte": "pixabay",
+      "id": "91384",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-91384/",
+      "usado_em": "2026-12-26T22:04:59.809332"
     }
   },
   "roteiros_usados": [
