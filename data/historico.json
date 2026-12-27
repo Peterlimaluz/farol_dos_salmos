@@ -947,6 +947,22 @@
         "pixabay_369086"
       ],
       "atualizado_em": "2026-12-27T10:12:19.403978"
+    },
+    "shorts_20261227_170404": {
+      "formato": "shorts",
+      "titulo": "Encontre Descanso e Paz para Sua Alma Hoje",
+      "status": "postado",
+      "youtube_id": "BjOQRqslp8I",
+      "url_youtube": "https://youtu.be/BjOQRqslp8I",
+      "clipes_ids": [
+        "pixabay_19365",
+        "pixabay_22524",
+        "pixabay_102094",
+        "pixabay_33894",
+        "pixabay_68513",
+        "pixabay_31249"
+      ],
+      "atualizado_em": "2026-12-27T17:05:00.900168"
     }
   },
   "clipes_usados": {
@@ -4785,6 +4801,48 @@
       "query": "peaceful mountains sunrise clouds",
       "pagina_origem": "https://pixabay.com/videos/id-369086/",
       "usado_em": "2026-12-27T10:12:19.399176"
+    },
+    "pixabay_19365": {
+      "fonte": "pixabay",
+      "id": "19365",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-19365/",
+      "usado_em": "2026-12-27T17:05:00.895356"
+    },
+    "pixabay_22524": {
+      "fonte": "pixabay",
+      "id": "22524",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-22524/",
+      "usado_em": "2026-12-27T17:05:00.895356"
+    },
+    "pixabay_102094": {
+      "fonte": "pixabay",
+      "id": "102094",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-102094/",
+      "usado_em": "2026-12-27T17:05:00.895356"
+    },
+    "pixabay_33894": {
+      "fonte": "pixabay",
+      "id": "33894",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-33894/",
+      "usado_em": "2026-12-27T17:05:00.895356"
+    },
+    "pixabay_68513": {
+      "fonte": "pixabay",
+      "id": "68513",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-68513/",
+      "usado_em": "2026-12-27T17:05:00.895356"
+    },
+    "pixabay_31249": {
+      "fonte": "pixabay",
+      "id": "31249",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-31249/",
+      "usado_em": "2026-12-27T17:05:00.895356"
     }
   },
   "roteiros_usados": [
