@@ -963,6 +963,24 @@
         "pixabay_31249"
       ],
       "atualizado_em": "2026-12-27T17:05:00.900168"
+    },
+    "shorts_20261227_220404": {
+      "formato": "shorts",
+      "titulo": "Manhã de Paz: Entregue Seu Dia nas Mãos de Deus",
+      "status": "postado",
+      "youtube_id": "Bp0JfehneGA",
+      "url_youtube": "https://youtu.be/Bp0JfehneGA",
+      "clipes_ids": [
+        "pixabay_128666",
+        "pixabay_199001",
+        "pixabay_53754",
+        "pixabay_4305",
+        "pixabay_228447",
+        "pixabay_42824",
+        "pixabay_31654",
+        "pixabay_119592"
+      ],
+      "atualizado_em": "2026-12-27T22:05:19.170706"
     }
   },
   "clipes_usados": {
@@ -4843,6 +4861,62 @@
       "query": "sunbeams clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-31249/",
       "usado_em": "2026-12-27T17:05:00.895356"
+    },
+    "pixabay_128666": {
+      "fonte": "pixabay",
+      "id": "128666",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-128666/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_199001": {
+      "fonte": "pixabay",
+      "id": "199001",
+      "query": "candle light warm peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-199001/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_53754": {
+      "fonte": "pixabay",
+      "id": "53754",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-53754/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_4305": {
+      "fonte": "pixabay",
+      "id": "4305",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-4305/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_228447": {
+      "fonte": "pixabay",
+      "id": "228447",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-228447/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_42824": {
+      "fonte": "pixabay",
+      "id": "42824",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-42824/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_31654": {
+      "fonte": "pixabay",
+      "id": "31654",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-31654/",
+      "usado_em": "2026-12-27T22:05:19.166548"
+    },
+    "pixabay_119592": {
+      "fonte": "pixabay",
+      "id": "119592",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-119592/",
+      "usado_em": "2026-12-27T22:05:19.166548"
     }
   },
   "roteiros_usados": [
