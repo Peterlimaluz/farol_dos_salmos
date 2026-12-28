@@ -1029,6 +1029,24 @@
         "pixabay_22713"
       ],
       "atualizado_em": "2026-12-28T10:12:42.799560"
+    },
+    "shorts_20261228_170409": {
+      "formato": "shorts",
+      "titulo": "Renove Suas Esperanças Nesta Manhã Com Deus",
+      "status": "postado",
+      "youtube_id": "KM8II6prHPE",
+      "url_youtube": "https://youtu.be/KM8II6prHPE",
+      "clipes_ids": [
+        "pixabay_228847",
+        "pixabay_63559",
+        "pixabay_34260",
+        "pixabay_23881",
+        "pixabay_215922",
+        "pixabay_203678",
+        "pixabay_267095",
+        "pixabay_134908"
+      ],
+      "atualizado_em": "2026-12-28T17:05:29.329841"
     }
   },
   "clipes_usados": {
@@ -5231,6 +5249,62 @@
       "query": "calm ocean sunset golden horizon",
       "pagina_origem": "https://pixabay.com/videos/id-22713/",
       "usado_em": "2026-12-28T10:12:42.794920"
+    },
+    "pixabay_228847": {
+      "fonte": "pixabay",
+      "id": "228847",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-228847/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_63559": {
+      "fonte": "pixabay",
+      "id": "63559",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-63559/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_34260": {
+      "fonte": "pixabay",
+      "id": "34260",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-34260/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_23881": {
+      "fonte": "pixabay",
+      "id": "23881",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-23881/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_215922": {
+      "fonte": "pixabay",
+      "id": "215922",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-215922/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_203678": {
+      "fonte": "pixabay",
+      "id": "203678",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-203678/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_267095": {
+      "fonte": "pixabay",
+      "id": "267095",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-267095/",
+      "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_134908": {
+      "fonte": "pixabay",
+      "id": "134908",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-134908/",
+      "usado_em": "2026-12-28T17:05:29.325406"
     }
   },
   "roteiros_usados": [
