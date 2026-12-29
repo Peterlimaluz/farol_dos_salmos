@@ -1047,6 +1047,24 @@
         "pixabay_134908"
       ],
       "atualizado_em": "2026-12-28T17:05:29.329841"
+    },
+    "shorts_20261228_220406": {
+      "formato": "shorts",
+      "titulo": "Manhã Abençoada: Entregue Seu Dia a Deus Com Paz",
+      "status": "postado",
+      "youtube_id": "Xt7Gsn1INbw",
+      "url_youtube": "https://youtu.be/Xt7Gsn1INbw",
+      "clipes_ids": [
+        "pixabay_102102",
+        "pixabay_111101",
+        "pixabay_233609",
+        "pixabay_206272",
+        "pixabay_6155",
+        "pixabay_15964",
+        "pixabay_241091",
+        "pixabay_249447"
+      ],
+      "atualizado_em": "2026-12-28T22:04:56.411351"
     }
   },
   "clipes_usados": {
@@ -5305,6 +5323,62 @@
       "query": "praying hands peaceful light",
       "pagina_origem": "https://pixabay.com/videos/id-134908/",
       "usado_em": "2026-12-28T17:05:29.325406"
+    },
+    "pixabay_102102": {
+      "fonte": "pixabay",
+      "id": "102102",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-102102/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_111101": {
+      "fonte": "pixabay",
+      "id": "111101",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-111101/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_233609": {
+      "fonte": "pixabay",
+      "id": "233609",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-233609/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_206272": {
+      "fonte": "pixabay",
+      "id": "206272",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-206272/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_6155": {
+      "fonte": "pixabay",
+      "id": "6155",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-6155/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_15964": {
+      "fonte": "pixabay",
+      "id": "15964",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-15964/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_241091": {
+      "fonte": "pixabay",
+      "id": "241091",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-241091/",
+      "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_249447": {
+      "fonte": "pixabay",
+      "id": "249447",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-249447/",
+      "usado_em": "2026-12-28T22:04:56.408114"
     }
   },
   "roteiros_usados": [
