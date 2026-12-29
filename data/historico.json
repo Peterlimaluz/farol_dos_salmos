@@ -1096,6 +1096,25 @@
         "pixabay_262915"
       ],
       "atualizado_em": "2026-12-29T10:08:59.975199"
+    },
+    "shorts_20261229_170432": {
+      "formato": "shorts",
+      "titulo": "Alívio Para a Sua Alma Cansada",
+      "status": "postado",
+      "youtube_id": "J7TqTBJSngo",
+      "url_youtube": "https://youtu.be/J7TqTBJSngo",
+      "clipes_ids": [
+        "pixabay_200479",
+        "pixabay_57647",
+        "pixabay_227060",
+        "pixabay_158384",
+        "pixabay_164360",
+        "pixabay_266428",
+        "pixabay_203416",
+        "pixabay_152740",
+        "pixabay_215858"
+      ],
+      "atualizado_em": "2026-12-29T17:05:50.433306"
     }
   },
   "clipes_usados": {
@@ -5557,6 +5576,69 @@
       "query": "calm ocean sunset golden horizon",
       "pagina_origem": "https://pixabay.com/videos/id-262915/",
       "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_200479": {
+      "fonte": "pixabay",
+      "id": "200479",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-200479/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_57647": {
+      "fonte": "pixabay",
+      "id": "57647",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-57647/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_227060": {
+      "fonte": "pixabay",
+      "id": "227060",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-227060/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_158384": {
+      "fonte": "pixabay",
+      "id": "158384",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-158384/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_164360": {
+      "fonte": "pixabay",
+      "id": "164360",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-164360/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_266428": {
+      "fonte": "pixabay",
+      "id": "266428",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-266428/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_203416": {
+      "fonte": "pixabay",
+      "id": "203416",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-203416/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_152740": {
+      "fonte": "pixabay",
+      "id": "152740",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-152740/",
+      "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_215858": {
+      "fonte": "pixabay",
+      "id": "215858",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-215858/",
+      "usado_em": "2026-12-29T17:05:50.428677"
     }
   },
   "roteiros_usados": [
