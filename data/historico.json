@@ -1065,6 +1065,37 @@
         "pixabay_249447"
       ],
       "atualizado_em": "2026-12-28T22:04:56.411351"
+    },
+    "longo_20261229_100534": {
+      "formato": "longo",
+      "titulo": "Manhã de Graça: A Tua Casa Sob a Proteção Divina",
+      "status": "postado",
+      "youtube_id": "sxafxkY19Co",
+      "url_youtube": "https://youtu.be/sxafxkY19Co",
+      "clipes_ids": [
+        "pixabay_341767",
+        "pixabay_348917",
+        "pixabay_324297",
+        "pixabay_27111",
+        "pixabay_297297",
+        "pixabay_10107",
+        "pixabay_168309",
+        "pixabay_347107",
+        "pixabay_258649",
+        "pixabay_319665",
+        "pixabay_379001",
+        "pixabay_319751",
+        "pixabay_289855",
+        "pixabay_316767",
+        "pixabay_245182",
+        "pixabay_15351",
+        "pixabay_240505",
+        "pixabay_312258",
+        "pixabay_59291",
+        "pixabay_264472",
+        "pixabay_262915"
+      ],
+      "atualizado_em": "2026-12-29T10:08:59.975199"
     }
   },
   "clipes_usados": {
@@ -5379,6 +5410,153 @@
       "query": "morning sunlight nature calm",
       "pagina_origem": "https://pixabay.com/videos/id-249447/",
       "usado_em": "2026-12-28T22:04:56.408114"
+    },
+    "pixabay_341767": {
+      "fonte": "pixabay",
+      "id": "341767",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-341767/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_348917": {
+      "fonte": "pixabay",
+      "id": "348917",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-348917/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_324297": {
+      "fonte": "pixabay",
+      "id": "324297",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-324297/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_27111": {
+      "fonte": "pixabay",
+      "id": "27111",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-27111/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_297297": {
+      "fonte": "pixabay",
+      "id": "297297",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-297297/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_10107": {
+      "fonte": "pixabay",
+      "id": "10107",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-10107/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_168309": {
+      "fonte": "pixabay",
+      "id": "168309",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-168309/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_347107": {
+      "fonte": "pixabay",
+      "id": "347107",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-347107/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_258649": {
+      "fonte": "pixabay",
+      "id": "258649",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-258649/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_319665": {
+      "fonte": "pixabay",
+      "id": "319665",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-319665/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_379001": {
+      "fonte": "pixabay",
+      "id": "379001",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-379001/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_319751": {
+      "fonte": "pixabay",
+      "id": "319751",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-319751/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_289855": {
+      "fonte": "pixabay",
+      "id": "289855",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-289855/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_316767": {
+      "fonte": "pixabay",
+      "id": "316767",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-316767/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_245182": {
+      "fonte": "pixabay",
+      "id": "245182",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-245182/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_15351": {
+      "fonte": "pixabay",
+      "id": "15351",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-15351/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_240505": {
+      "fonte": "pixabay",
+      "id": "240505",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-240505/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_312258": {
+      "fonte": "pixabay",
+      "id": "312258",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-312258/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_59291": {
+      "fonte": "pixabay",
+      "id": "59291",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-59291/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_264472": {
+      "fonte": "pixabay",
+      "id": "264472",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-264472/",
+      "usado_em": "2026-12-29T10:08:59.970599"
+    },
+    "pixabay_262915": {
+      "fonte": "pixabay",
+      "id": "262915",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-262915/",
+      "usado_em": "2026-12-29T10:08:59.970599"
     }
   },
   "roteiros_usados": [
