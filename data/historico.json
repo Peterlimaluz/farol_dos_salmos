@@ -1115,6 +1115,24 @@
         "pixabay_215858"
       ],
       "atualizado_em": "2026-12-29T17:05:50.433306"
+    },
+    "shorts_20261229_220411": {
+      "formato": "shorts",
+      "titulo": "Esperança Viva nos Dias de Luta",
+      "status": "postado",
+      "youtube_id": "CZU-Dc1O-AE",
+      "url_youtube": "https://youtu.be/CZU-Dc1O-AE",
+      "clipes_ids": [
+        "pixabay_48899",
+        "pixabay_379950",
+        "pixabay_157349",
+        "pixabay_214582",
+        "pixabay_35539",
+        "pixabay_45744",
+        "pixabay_93388",
+        "pixabay_135997"
+      ],
+      "atualizado_em": "2026-12-29T22:05:31.023031"
     }
   },
   "clipes_usados": {
@@ -5639,6 +5657,62 @@
       "query": "sunbeams clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-215858/",
       "usado_em": "2026-12-29T17:05:50.428677"
+    },
+    "pixabay_48899": {
+      "fonte": "pixabay",
+      "id": "48899",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-48899/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_379950": {
+      "fonte": "pixabay",
+      "id": "379950",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-379950/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_157349": {
+      "fonte": "pixabay",
+      "id": "157349",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-157349/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_214582": {
+      "fonte": "pixabay",
+      "id": "214582",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-214582/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_35539": {
+      "fonte": "pixabay",
+      "id": "35539",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-35539/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_45744": {
+      "fonte": "pixabay",
+      "id": "45744",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-45744/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_93388": {
+      "fonte": "pixabay",
+      "id": "93388",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-93388/",
+      "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "pixabay_135997": {
+      "fonte": "pixabay",
+      "id": "135997",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-135997/",
+      "usado_em": "2026-12-29T22:05:31.017201"
     }
   },
   "roteiros_usados": [
