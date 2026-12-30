@@ -1161,6 +1161,23 @@
         "pixabay_236326"
       ],
       "atualizado_em": "2026-12-30T10:09:05.775094"
+    },
+    "shorts_20261230_170353": {
+      "formato": "shorts",
+      "titulo": "Manhã de Luz: Entregue Seu Dia nas Mãos de Deus",
+      "status": "postado",
+      "youtube_id": "wUlXfrGZ95c",
+      "url_youtube": "https://youtu.be/wUlXfrGZ95c",
+      "clipes_ids": [
+        "pixabay_282995",
+        "pixabay_20322",
+        "pixabay_138278",
+        "pixabay_20091",
+        "pixabay_90453",
+        "pixabay_201078",
+        "pixabay_68743"
+      ],
+      "atualizado_em": "2026-12-30T17:04:51.618152"
     }
   },
   "clipes_usados": {
@@ -5867,6 +5884,55 @@
       "query": "calm ocean sunset golden horizon",
       "pagina_origem": "https://pixabay.com/videos/id-236326/",
       "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_282995": {
+      "fonte": "pixabay",
+      "id": "282995",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-282995/",
+      "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_20322": {
+      "fonte": "pixabay",
+      "id": "20322",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-20322/",
+      "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_138278": {
+      "fonte": "pixabay",
+      "id": "138278",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-138278/",
+      "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_20091": {
+      "fonte": "pixabay",
+      "id": "20091",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-20091/",
+      "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_90453": {
+      "fonte": "pixabay",
+      "id": "90453",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-90453/",
+      "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_201078": {
+      "fonte": "pixabay",
+      "id": "201078",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-201078/",
+      "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_68743": {
+      "fonte": "pixabay",
+      "id": "68743",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-68743/",
+      "usado_em": "2026-12-30T17:04:51.613920"
     }
   },
   "roteiros_usados": [
