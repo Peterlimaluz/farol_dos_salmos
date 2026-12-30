@@ -1133,6 +1133,34 @@
         "pixabay_135997"
       ],
       "atualizado_em": "2026-12-29T22:05:31.023031"
+    },
+    "longo_20261230_100542": {
+      "formato": "longo",
+      "titulo": "Escudo de Amor e Paz Para o Seu Lar",
+      "status": "postado",
+      "youtube_id": "oqBHriYMPmM",
+      "url_youtube": "https://youtu.be/oqBHriYMPmM",
+      "clipes_ids": [
+        "wikimedia_ken_burns_wikimedia_204563964",
+        "wikimedia_ken_burns_wikimedia_170646147",
+        "pixabay_27197",
+        "pixabay_314472",
+        "pixabay_154586",
+        "pixabay_86697",
+        "pixabay_203408",
+        "pixabay_30222",
+        "pixabay_63736",
+        "pixabay_38258",
+        "pixabay_166852",
+        "pixabay_313145",
+        "pixabay_220339",
+        "pixabay_187612",
+        "pixabay_149456",
+        "pixabay_247154",
+        "pixabay_305657",
+        "pixabay_236326"
+      ],
+      "atualizado_em": "2026-12-30T10:09:05.775094"
     }
   },
   "clipes_usados": {
@@ -5713,6 +5741,132 @@
       "query": "morning sunlight nature calm",
       "pagina_origem": "https://pixabay.com/videos/id-135997/",
       "usado_em": "2026-12-29T22:05:31.017201"
+    },
+    "wikimedia_ken_burns_wikimedia_204563964": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_204563964",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "wikimedia_ken_burns_wikimedia_170646147": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_170646147",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_27197": {
+      "fonte": "pixabay",
+      "id": "27197",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-27197/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_314472": {
+      "fonte": "pixabay",
+      "id": "314472",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-314472/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_154586": {
+      "fonte": "pixabay",
+      "id": "154586",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-154586/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_86697": {
+      "fonte": "pixabay",
+      "id": "86697",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-86697/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_203408": {
+      "fonte": "pixabay",
+      "id": "203408",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-203408/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_30222": {
+      "fonte": "pixabay",
+      "id": "30222",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-30222/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_63736": {
+      "fonte": "pixabay",
+      "id": "63736",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-63736/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_38258": {
+      "fonte": "pixabay",
+      "id": "38258",
+      "query": "praying hands warm peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-38258/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_166852": {
+      "fonte": "pixabay",
+      "id": "166852",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-166852/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_313145": {
+      "fonte": "pixabay",
+      "id": "313145",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-313145/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_220339": {
+      "fonte": "pixabay",
+      "id": "220339",
+      "query": "sunlight rays through clouds sky",
+      "pagina_origem": "https://pixabay.com/videos/id-220339/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_187612": {
+      "fonte": "pixabay",
+      "id": "187612",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-187612/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_149456": {
+      "fonte": "pixabay",
+      "id": "149456",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-149456/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_247154": {
+      "fonte": "pixabay",
+      "id": "247154",
+      "query": "peaceful mountains sunrise clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-247154/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_305657": {
+      "fonte": "pixabay",
+      "id": "305657",
+      "query": "morning sunbeams forest nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-305657/",
+      "usado_em": "2026-12-30T10:09:05.770950"
+    },
+    "pixabay_236326": {
+      "fonte": "pixabay",
+      "id": "236326",
+      "query": "calm ocean sunset golden horizon",
+      "pagina_origem": "https://pixabay.com/videos/id-236326/",
+      "usado_em": "2026-12-30T10:09:05.770950"
     }
   },
   "roteiros_usados": [
