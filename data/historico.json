@@ -1229,6 +1229,23 @@
         "pixabay_200116"
       ],
       "atualizado_em": "2026-12-31T18:51:46.845970"
+    },
+    "shorts_20261231_191926": {
+      "formato": "shorts",
+      "titulo": "Deus Não Te Deixa Sozinho na Tempestade",
+      "status": "postado",
+      "youtube_id": "JhtGD_xAknE",
+      "url_youtube": "https://youtu.be/JhtGD_xAknE",
+      "clipes_ids": [
+        "pixabay_197435",
+        "pixabay_379249",
+        "pixabay_143754",
+        "pixabay_32002",
+        "pixabay_105553",
+        "pixabay_90048",
+        "pixabay_220121"
+      ],
+      "atualizado_em": "2026-12-31T19:19:55.978370"
     }
   },
   "clipes_usados": {
@@ -6131,6 +6148,55 @@
       "query": "church window sunlight rays",
       "pagina_origem": "https://pixabay.com/videos/id-200116/",
       "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_197435": {
+      "fonte": "pixabay",
+      "id": "197435",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-197435/",
+      "usado_em": "2026-12-31T19:19:55.967936"
+    },
+    "pixabay_379249": {
+      "fonte": "pixabay",
+      "id": "379249",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-379249/",
+      "usado_em": "2026-12-31T19:19:55.967936"
+    },
+    "pixabay_143754": {
+      "fonte": "pixabay",
+      "id": "143754",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-143754/",
+      "usado_em": "2026-12-31T19:19:55.967936"
+    },
+    "pixabay_32002": {
+      "fonte": "pixabay",
+      "id": "32002",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-32002/",
+      "usado_em": "2026-12-31T19:19:55.967936"
+    },
+    "pixabay_105553": {
+      "fonte": "pixabay",
+      "id": "105553",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-105553/",
+      "usado_em": "2026-12-31T19:19:55.967936"
+    },
+    "pixabay_90048": {
+      "fonte": "pixabay",
+      "id": "90048",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-90048/",
+      "usado_em": "2026-12-31T19:19:55.967936"
+    },
+    "pixabay_220121": {
+      "fonte": "pixabay",
+      "id": "220121",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-220121/",
+      "usado_em": "2026-12-31T19:19:55.967936"
     }
   },
   "roteiros_usados": [
