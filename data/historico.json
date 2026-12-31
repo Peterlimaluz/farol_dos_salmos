@@ -1178,6 +1178,24 @@
         "pixabay_68743"
       ],
       "atualizado_em": "2026-12-30T17:04:51.618152"
+    },
+    "shorts_20261230_220416": {
+      "formato": "shorts",
+      "titulo": "Bênção e Paz Para o Seu Lar",
+      "status": "postado",
+      "youtube_id": "Gc1YgeitvjU",
+      "url_youtube": "https://youtu.be/Gc1YgeitvjU",
+      "clipes_ids": [
+        "pixabay_56509",
+        "pixabay_177080",
+        "pixabay_364088",
+        "pixabay_210264",
+        "pixabay_114447",
+        "pixabay_238505",
+        "pixabay_283615",
+        "pixabay_186950"
+      ],
+      "atualizado_em": "2026-12-30T22:05:30.614203"
     }
   },
   "clipes_usados": {
@@ -5933,6 +5951,62 @@
       "query": "sunbeams clouds golden sky",
       "pagina_origem": "https://pixabay.com/videos/id-68743/",
       "usado_em": "2026-12-30T17:04:51.613920"
+    },
+    "pixabay_56509": {
+      "fonte": "pixabay",
+      "id": "56509",
+      "query": "sunbeams clouds golden sky",
+      "pagina_origem": "https://pixabay.com/videos/id-56509/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_177080": {
+      "fonte": "pixabay",
+      "id": "177080",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-177080/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_364088": {
+      "fonte": "pixabay",
+      "id": "364088",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-364088/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_210264": {
+      "fonte": "pixabay",
+      "id": "210264",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-210264/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_114447": {
+      "fonte": "pixabay",
+      "id": "114447",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-114447/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_238505": {
+      "fonte": "pixabay",
+      "id": "238505",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-238505/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_283615": {
+      "fonte": "pixabay",
+      "id": "283615",
+      "query": "lighthouse sunrise ocean golden",
+      "pagina_origem": "https://pixabay.com/videos/id-283615/",
+      "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "pixabay_186950": {
+      "fonte": "pixabay",
+      "id": "186950",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-186950/",
+      "usado_em": "2026-12-30T22:05:30.609420"
     }
   },
   "roteiros_usados": [
