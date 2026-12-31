@@ -1211,6 +1211,24 @@
         "wikimedia_ken_burns_wikimedia_80943778"
       ],
       "atualizado_em": "2026-12-31T10:06:39.089598"
+    },
+    "shorts_20261231_185105": {
+      "formato": "shorts",
+      "titulo": "Manhã de Paz: Entregue Seu Dia nas Mãos do Senhor",
+      "status": "postado",
+      "youtube_id": "amMjzcUxH7M",
+      "url_youtube": "https://youtu.be/amMjzcUxH7M",
+      "clipes_ids": [
+        "pixabay_287510",
+        "pixabay_303275",
+        "pixabay_204565",
+        "pixabay_258801",
+        "pixabay_132274",
+        "pixabay_102095",
+        "pixabay_244379",
+        "pixabay_200116"
+      ],
+      "atualizado_em": "2026-12-31T18:51:46.845970"
     }
   },
   "clipes_usados": {
@@ -6057,6 +6075,62 @@
       "query": "",
       "pagina_origem": "",
       "usado_em": "2026-12-31T10:06:39.084751"
+    },
+    "pixabay_287510": {
+      "fonte": "pixabay",
+      "id": "287510",
+      "query": "candle light warm peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-287510/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_303275": {
+      "fonte": "pixabay",
+      "id": "303275",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-303275/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_204565": {
+      "fonte": "pixabay",
+      "id": "204565",
+      "query": "praying hands peaceful light",
+      "pagina_origem": "https://pixabay.com/videos/id-204565/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_258801": {
+      "fonte": "pixabay",
+      "id": "258801",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-258801/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_132274": {
+      "fonte": "pixabay",
+      "id": "132274",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-132274/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_102095": {
+      "fonte": "pixabay",
+      "id": "102095",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-102095/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_244379": {
+      "fonte": "pixabay",
+      "id": "244379",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-244379/",
+      "usado_em": "2026-12-31T18:51:46.840998"
+    },
+    "pixabay_200116": {
+      "fonte": "pixabay",
+      "id": "200116",
+      "query": "church window sunlight rays",
+      "pagina_origem": "https://pixabay.com/videos/id-200116/",
+      "usado_em": "2026-12-31T18:51:46.840998"
     }
   },
   "roteiros_usados": [
