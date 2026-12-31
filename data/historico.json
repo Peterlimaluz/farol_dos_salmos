@@ -1196,6 +1196,21 @@
         "pixabay_186950"
       ],
       "atualizado_em": "2026-12-30T22:05:30.614203"
+    },
+    "longo_20261231_100454": {
+      "formato": "longo",
+      "titulo": "A Tua Casa Abençoada: Paz, Saúde e Trabalho em Deus",
+      "status": "postado",
+      "youtube_id": "kLFwXYT4Ysc",
+      "url_youtube": "https://youtu.be/kLFwXYT4Ysc",
+      "clipes_ids": [
+        "wikimedia_ken_burns_wikimedia_80943787",
+        "wikimedia_ken_burns_wikimedia_80943779",
+        "wikimedia_ken_burns_wikimedia_80943783",
+        "wikimedia_ken_burns_wikimedia_80943782",
+        "wikimedia_ken_burns_wikimedia_80943778"
+      ],
+      "atualizado_em": "2026-12-31T10:06:39.089598"
     }
   },
   "clipes_usados": {
@@ -6007,6 +6022,41 @@
       "query": "calm sea sunset golden",
       "pagina_origem": "https://pixabay.com/videos/id-186950/",
       "usado_em": "2026-12-30T22:05:30.609420"
+    },
+    "wikimedia_ken_burns_wikimedia_80943787": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_80943787",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-31T10:06:39.084751"
+    },
+    "wikimedia_ken_burns_wikimedia_80943779": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_80943779",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-31T10:06:39.084751"
+    },
+    "wikimedia_ken_burns_wikimedia_80943783": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_80943783",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-31T10:06:39.084751"
+    },
+    "wikimedia_ken_burns_wikimedia_80943782": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_80943782",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-31T10:06:39.084751"
+    },
+    "wikimedia_ken_burns_wikimedia_80943778": {
+      "fonte": "wikimedia_ken_burns",
+      "id": "wikimedia_80943778",
+      "query": "",
+      "pagina_origem": "",
+      "usado_em": "2026-12-31T10:06:39.084751"
     }
   },
   "roteiros_usados": [
