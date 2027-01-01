@@ -1262,6 +1262,23 @@
         "pixabay_224935"
       ],
       "atualizado_em": "2027-01-01T10:05:33.565920"
+    },
+    "shorts_20270101_170350": {
+      "formato": "shorts",
+      "titulo": "A Presença de Deus Sustenta Você na Provação",
+      "status": "postado",
+      "youtube_id": "Mexw7j5cyA8",
+      "url_youtube": "https://youtu.be/Mexw7j5cyA8",
+      "clipes_ids": [
+        "pixabay_324021",
+        "pixabay_330032",
+        "pixabay_254861",
+        "pixabay_250618",
+        "pixabay_380180",
+        "pixabay_385244",
+        "pixabay_107163"
+      ],
+      "atualizado_em": "2027-01-01T17:04:36.698022"
     }
   },
   "clipes_usados": {
@@ -6255,6 +6272,55 @@
       "query": "sunlight rays through clouds sky",
       "pagina_origem": "https://pixabay.com/videos/id-224935/",
       "usado_em": "2027-01-01T10:05:33.560717"
+    },
+    "pixabay_324021": {
+      "fonte": "pixabay",
+      "id": "324021",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-324021/",
+      "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_330032": {
+      "fonte": "pixabay",
+      "id": "330032",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-330032/",
+      "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_254861": {
+      "fonte": "pixabay",
+      "id": "254861",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-254861/",
+      "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_250618": {
+      "fonte": "pixabay",
+      "id": "250618",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-250618/",
+      "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_380180": {
+      "fonte": "pixabay",
+      "id": "380180",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-380180/",
+      "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_385244": {
+      "fonte": "pixabay",
+      "id": "385244",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-385244/",
+      "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_107163": {
+      "fonte": "pixabay",
+      "id": "107163",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-107163/",
+      "usado_em": "2027-01-01T17:04:36.691577"
     }
   },
   "roteiros_usados": [
