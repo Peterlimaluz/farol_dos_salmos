@@ -1279,6 +1279,23 @@
         "pixabay_107163"
       ],
       "atualizado_em": "2027-01-01T17:04:36.698022"
+    },
+    "shorts_20270101_220400": {
+      "formato": "shorts",
+      "titulo": "Manhã de Graça: Comece o Dia Com Fé e Esperança",
+      "status": "postado",
+      "youtube_id": "TEg6kFWh0Vw",
+      "url_youtube": "https://youtu.be/TEg6kFWh0Vw",
+      "clipes_ids": [
+        "pixabay_258793",
+        "pixabay_240017",
+        "pixabay_82574",
+        "pixabay_310473",
+        "pixabay_381376",
+        "pixabay_133896",
+        "pixabay_266938"
+      ],
+      "atualizado_em": "2027-01-01T22:04:33.174100"
     }
   },
   "clipes_usados": {
@@ -6321,6 +6338,55 @@
       "query": "morning sunlight nature calm",
       "pagina_origem": "https://pixabay.com/videos/id-107163/",
       "usado_em": "2027-01-01T17:04:36.691577"
+    },
+    "pixabay_258793": {
+      "fonte": "pixabay",
+      "id": "258793",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-258793/",
+      "usado_em": "2027-01-01T22:04:33.170248"
+    },
+    "pixabay_240017": {
+      "fonte": "pixabay",
+      "id": "240017",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-240017/",
+      "usado_em": "2027-01-01T22:04:33.170248"
+    },
+    "pixabay_82574": {
+      "fonte": "pixabay",
+      "id": "82574",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-82574/",
+      "usado_em": "2027-01-01T22:04:33.170248"
+    },
+    "pixabay_310473": {
+      "fonte": "pixabay",
+      "id": "310473",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-310473/",
+      "usado_em": "2027-01-01T22:04:33.170248"
+    },
+    "pixabay_381376": {
+      "fonte": "pixabay",
+      "id": "381376",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-381376/",
+      "usado_em": "2027-01-01T22:04:33.170248"
+    },
+    "pixabay_133896": {
+      "fonte": "pixabay",
+      "id": "133896",
+      "query": "calm sea sunset golden",
+      "pagina_origem": "https://pixabay.com/videos/id-133896/",
+      "usado_em": "2027-01-01T22:04:33.170248"
+    },
+    "pixabay_266938": {
+      "fonte": "pixabay",
+      "id": "266938",
+      "query": "morning sunlight nature calm",
+      "pagina_origem": "https://pixabay.com/videos/id-266938/",
+      "usado_em": "2027-01-01T22:04:33.170248"
     }
   },
   "roteiros_usados": [
